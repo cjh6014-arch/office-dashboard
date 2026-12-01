@@ -1,9 +1,15 @@
 [
  {
+  "year": 2020,
+  "amount": 0.5,
+  "count": 238,
+  "months": 1
+ },
+ {
   "year": 2021,
-  "amount": 9.6,
-  "count": 3686,
-  "months": 11
+  "amount": 11.4,
+  "count": 4212,
+  "months": 12
  },
  {
   "year": 2022,
@@ -31,8 +37,8 @@
  },
  {
   "year": 2026,
-  "amount": 12.2,
-  "count": 3235,
-  "months": 11
+  "amount": 12.3,
+  "count": 3253,
+  "months": 12
  }
 ]
