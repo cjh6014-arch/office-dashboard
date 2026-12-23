@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-22 15:58",
+ "updated": "2026-12-23 15:22",
  "sample": false,
  "coverage": {
   "scanned": 5067,
   "total": 5067,
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "owner": "최재현, DB캐피탈 기업금융3팀",
  "permits": [
@@ -306,8 +306,8 @@
    "lat": 37.9738780029165,
    "lng": 127.067556635095,
    "gfa": 7870,
-   "office_ratio": null,
-   "ratio_n": 0,
+   "office_ratio": 0.4,
+   "ratio_n": 2,
    "floors": "",
    "bjd": "11000",
    "plat_gb": "0",
@@ -324,6 +324,37 @@
    "articles": [],
    "articles_checked": "2026-12-22",
    "conv": false
+  },
+  {
+   "id": 1000000000000001071605,
+   "name": "신동아하이펠리스",
+   "kind": "대수선",
+   "sido": "서울",
+   "sigungu": "영등포구",
+   "sgg_code": "11560",
+   "dong": "양평동2가",
+   "zone": "YBD",
+   "lat": 37.5219041992114,
+   "lng": 126.884667042395,
+   "gfa": 62419,
+   "office_ratio": null,
+   "ratio_n": 0,
+   "floors": "",
+   "bjd": "12600",
+   "plat_gb": "0",
+   "bun": "0001",
+   "ji": "0001",
+   "addr": "서울특별시 영등포구 양평동2가 1-1번지",
+   "public": false,
+   "geocoded": true,
+   "permit": "2026-11-24",
+   "start": "2026-11-27",
+   "complete": null,
+   "stage": "공사 중",
+   "exclude": false,
+   "articles": [],
+   "articles_checked": "2026-12-23",
+   "conv": true
   },
   {
    "id": 1000000000000001071114,
@@ -1062,6 +1093,37 @@
    "conv": true
   },
   {
+   "id": 1000000000000001065345,
+   "name": "성진빌딩",
+   "kind": "용도변경",
+   "sido": "서울",
+   "sigungu": "송파구",
+   "sgg_code": "11710",
+   "dong": "잠실동",
+   "zone": "서울 기타",
+   "lat": 37.5114801270556,
+   "lng": 127.081492412017,
+   "gfa": 4811,
+   "office_ratio": 0.14,
+   "ratio_n": 2,
+   "floors": "",
+   "bjd": "10100",
+   "plat_gb": "0",
+   "bun": "0181",
+   "ji": "0002",
+   "addr": "서울특별시 송파구 잠실동 181-2번지",
+   "public": false,
+   "geocoded": true,
+   "permit": "2026-11-12",
+   "start": null,
+   "complete": null,
+   "stage": "착공 전",
+   "exclude": false,
+   "articles": [],
+   "articles_checked": "2026-12-23",
+   "conv": true
+  },
+  {
    "id": 1000000000000001064580,
    "name": "한화생명보험(주) 전주사옥",
    "kind": "용도변경",
@@ -1124,6 +1186,37 @@
    "conv": true
   },
   {
+   "id": 1000000000000001063181,
+   "name": "안양벤처텔",
+   "kind": "용도변경",
+   "sido": "경기",
+   "sigungu": "안양시 동안구",
+   "sgg_code": "41173",
+   "dong": "비산동",
+   "zone": "수도권",
+   "lat": 37.3908094123763,
+   "lng": 126.949557471552,
+   "gfa": 18815,
+   "office_ratio": 0.36,
+   "ratio_n": 2,
+   "floors": "",
+   "bjd": "10100",
+   "plat_gb": "0",
+   "bun": "1107",
+   "ji": "0001",
+   "addr": "경기도 안양시 동안구 비산동 1107-1번지",
+   "public": false,
+   "geocoded": true,
+   "permit": "2026-11-10",
+   "start": null,
+   "complete": null,
+   "stage": "착공 전",
+   "exclude": false,
+   "articles": [],
+   "articles_checked": "2026-12-23",
+   "conv": true
+  },
+  {
    "id": 1000000000000001062257,
    "name": "과천시 별양동 업무시설",
    "kind": "용도변경",
@@ -1153,6 +1246,37 @@
    "articles": [],
    "articles_checked": "2026-12-18",
    "conv": true
+  },
+  {
+   "id": 1000000000000001062633,
+   "name": "매탄1동 행정복지센터",
+   "kind": "신축",
+   "sido": "경기",
+   "sigungu": "수원시 영통구",
+   "sgg_code": "41117",
+   "dong": "매탄동",
+   "zone": "수도권",
+   "lat": 37.2703086186586,
+   "lng": 127.04068342045,
+   "gfa": 2999,
+   "office_ratio": null,
+   "ratio_n": 0,
+   "floors": "",
+   "bjd": "10100",
+   "plat_gb": "0",
+   "bun": "0899",
+   "ji": "0001",
+   "addr": "경기도 수원시 영통구 매탄동 899-1번지",
+   "public": true,
+   "geocoded": true,
+   "permit": "2026-11-09",
+   "start": null,
+   "complete": null,
+   "stage": "착공 전",
+   "exclude": false,
+   "articles": [],
+   "articles_checked": "2026-12-23",
+   "conv": false
   },
   {
    "id": 1000000000000001062050,
@@ -1620,8 +1744,8 @@
    "lat": 37.3763115075634,
    "lng": 126.787930827369,
    "gfa": 11305,
-   "office_ratio": null,
-   "ratio_n": 0,
+   "office_ratio": 0.71,
+   "ratio_n": 2,
    "floors": "",
    "bjd": "13000",
    "plat_gb": "0",
@@ -1638,6 +1762,37 @@
    "articles": [],
    "articles_checked": "2026-12-22",
    "conv": false
+  },
+  {
+   "id": 1000000000000001059203,
+   "name": "디자인센터진우",
+   "kind": "대수선",
+   "sido": "경기",
+   "sigungu": "수원시 팔달구",
+   "sgg_code": "41115",
+   "dong": "인계동",
+   "zone": "수도권",
+   "lat": 37.27192857337,
+   "lng": 127.035140267698,
+   "gfa": 1316,
+   "office_ratio": null,
+   "ratio_n": 0,
+   "floors": "",
+   "bjd": "14100",
+   "plat_gb": "0",
+   "bun": "0369",
+   "ji": "0006",
+   "addr": "경기도 수원시 팔달구 인계동 369-6번지",
+   "public": false,
+   "geocoded": true,
+   "permit": "2026-11-03",
+   "start": null,
+   "complete": null,
+   "stage": "착공 전",
+   "exclude": false,
+   "articles": [],
+   "articles_checked": "2026-12-23",
+   "conv": true
   },
   {
    "id": 1000000000000001058563,
@@ -5302,7 +5457,7 @@
    "stage": "공사 중",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -5333,7 +5488,7 @@
    "stage": "공사 중",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -5364,7 +5519,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -5378,7 +5533,7 @@
    "zone": "수도권",
    "lat": 37.3854913738422,
    "lng": 126.936264558769,
-   "gfa": 1383,
+   "gfa": 1382,
    "office_ratio": null,
    "ratio_n": 0,
    "floors": "",
@@ -5391,8 +5546,8 @@
    "geocoded": true,
    "permit": "2026-09-30",
    "start": "2026-10-20",
-   "complete": null,
-   "stage": "공사 중",
+   "complete": "2026-11-18",
+   "stage": "준공",
    "exclude": false,
    "articles": [],
    "articles_checked": "2026-10-25",
@@ -5550,7 +5705,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -5581,7 +5736,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -5767,7 +5922,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -5958,15 +6113,9 @@
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OSHFyU0F5YUt1MWdmdlIzNVFmTUNkaVdEWUx4RW5fWHd6enlHWF9LOVRoVlVnLWNtMmZ2aGtsTUJwSnZMOUVDb3gxT2xOMlctdGRTNFo2YnlMc3k4U19kVU1ZeldvT01UU1FnRg?oc=5",
      "date": "2026-01-05",
      "source": "월간도시"
-    },
-    {
-     "title": "더와이즈그룹, 논현동 본사 사옥 부지 오피스 개발 재추진",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9WOUtHQ2hZZ0JPUGl2ZXVyLVBpZWlSREpuZEJodS14dXlHaHpUSnZTZkRVMVZDY00xdWZRR01Id0gybnZUV1h5UjR6bDJQWE5n?oc=5",
-     "date": "2026-03-10",
-     "source": "코어비트"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -6004,7 +6153,7 @@
      "source": "뉴스핌"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -6035,7 +6184,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -6065,15 +6214,8 @@
    "complete": "2026-09-22",
    "stage": "준공",
    "exclude": false,
-   "articles": [
-    {
-     "title": "애경그룹 '홍대시대' 활짝…동교동 신사옥 입주",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10UllSOWNMeEpObWlZLVFUZU9HaUJEeHJUcHBBU05hRzJtWlJZZGhYdl92b3pkTm1MTjRLenlxME9pQ0pvUUJiaVg5N09MVktnbHpFWFY4d19YZWR4UG5xdWkyNHlNVkRsMlE?oc=5",
-     "date": "2018-08-21",
-     "source": "서울파이낸스"
-    }
-   ],
-   "articles_checked": "2026-10-24",
+   "articles": [],
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -6104,7 +6246,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -6135,7 +6277,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -6321,7 +6463,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -6359,7 +6501,7 @@
      "source": "매일경제"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -6389,8 +6531,21 @@
    "complete": null,
    "stage": "착공 전",
    "exclude": false,
-   "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles": [
+    {
+     "title": "일자리 늘어나는 서울 강서구 오피스 시장 '들썩'",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BZGJkWFptcXZYRlB2WXI3RnhWWWhsQWhGdlhLcmlpUFJEc0lxNG12dFNGZ2NGX0tpTFpCR2FHM3NJVElJdm9Hb3ZXd21LQzVpZmJJUE1lQWpYMFlVVlVLRnZJaw?oc=5",
+     "date": "2021-06-29",
+     "source": "프라임경제"
+    },
+    {
+     "title": "서울 업무시설 거래량 1위 강서구 '마곡 아이파크 디어반' 주목",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3NEVkTGNzQ3ptYlNvT001YzFrZ0tGb0pJRVlyUDVGUFJRdjZZMnROYlhMT3JqOWFJOUtsbUdWZGZ4VTBWLWlZUWpvaThKQ0ppMF9QNzhidzRzbV9oTVBzWHp1SEw?oc=5",
+     "date": "2023-12-12",
+     "source": "국토일보"
+    }
+   ],
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -6614,7 +6769,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -6819,7 +6974,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -7062,7 +7217,7 @@
      "source": "마켓인"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -7124,7 +7279,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -7155,7 +7310,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -7323,7 +7478,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -7354,7 +7509,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -7526,10 +7681,10 @@
      "title": "[르포] 문정동 오피스텔, 미분양 털고 웃돈 '프리미엄'",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PZGRhQWFLNnNXV3R2V1lWQUVHbTFXa19JSkx3NDFzMFZTNzk0TklzNm16clhfeXF4bFNzYWtlNWd5VzByRUlwbFRYdWdJbDhQeFBuTE9HYzhGZTZfSV9kX2ZOeTNiblNCVFUzQTh3OW16b1pYVmRJemlYY9IBgAFBVV95cUxPemVDR0h0X01Vb2gzZEVjdzFhb0JXREFMX2NNYmZPbUZ0OWhfck9kLThsX2JvLVNFMWlmVXRPa05BSE1MR080WFh1aUJWcFN4eTYxODJ5UzZIakl4X3BOanhkbDRpNzAwb3B1VWd6bjlBdmU0NVpseWhDaFJfUWlGeA?oc=5",
      "date": "2017-12-22",
-     "source": "뉴데일리"
+     "source": "뉴데일리 경제"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -7560,7 +7715,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -7591,7 +7746,7 @@
    "stage": "공사 중",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -7958,7 +8113,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -8020,7 +8175,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -8051,7 +8206,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -8082,7 +8237,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -8113,7 +8268,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -8275,7 +8430,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -8723,7 +8878,7 @@
      "source": "영등포시대"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -9046,7 +9201,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -9077,7 +9232,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -9201,7 +9356,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -9267,22 +9422,22 @@
      "title": "“과장님 자리가 바로 내 앞”…정부세종청사 스마트오피스",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZX3ZxTjNEWVUzc0VXZTVISmNrM1BNZU10VnAzRXFkZXg0ZlJURG43Q2Nwb2lsSTRHRjNTejY0Tk5pVzh6VERTZ3FKeXY3UzhMcnhjQzZyLUdkZmd6ZURQT3ByUW9wVGJES1lTbA?oc=5",
      "date": "2017-01-02",
-     "source": "정책브리핑"
-    },
-    {
-     "title": "정부세종청사, 스마트오피스 새롭게 도입",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfZGdVNFdPRnJDNTNzeFpLMVlYZk5faXVWdkVRZVFTdnVlNUVNQmF2ZDJKSnlfWVVEOWQwTlZydUlyZHpZSUZBMXByZUZ6ZDRZdlVyWVNYWkpIVHZtZl9xenY3WFo?oc=5",
-     "date": "2017-01-02",
-     "source": "중도일보"
+     "source": "대한민국 정책브리핑"
     },
     {
      "title": "정부세종청사에도 스마트오피스…개방·수평적으로",
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9aTlExTjh2U1JxUTVNSkt6dU41R3lSalRSZG52T0kwVjlfemdIVHpGOUZQVE5ENmVPUjVpUmdzV0YxX1BMcEpqdDRPNW0tUQ?oc=5",
      "date": "2017-01-02",
      "source": "전자신문"
+    },
+    {
+     "title": "정부세종청사, 스마트오피스 새롭게 도입",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfZGdVNFdPRnJDNTNzeFpLMVlYZk5faXVWdkVRZVFTdnVlNUVNQmF2ZDJKSnlfWVVEOWQwTlZydUlyZHpZSUZBMXByZUZ6ZDRZdlVyWVNYWkpIVHZtZl9xenY3WFo?oc=5",
+     "date": "2017-01-02",
+     "source": "중도일보"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -9312,15 +9467,8 @@
    "complete": null,
    "stage": "착공 전",
    "exclude": false,
-   "articles": [
-    {
-     "title": "유신, 역삼동 사옥 매각…양재동 시대 연다",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LY0lpdEY5UU5kZ3dHei1ucEpjM3p0eFVlbVExb1drR3RrV0tHQXZZZmp5Y05KUW55YmRSbUxKMmRqd0d0YWZzcWR0d3FiSEhrWXVzSjFabktmbTNwc2JxUjdzaXQxODNPUy1BVHJpa1JXeW9NMlE?oc=5",
-     "date": "2024-10-08",
-     "source": "대한경제"
-    }
-   ],
-   "articles_checked": "2026-10-24",
+   "articles": [],
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -9351,7 +9499,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -9488,7 +9636,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -9650,7 +9798,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -9929,7 +10077,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -9967,7 +10115,7 @@
      "source": "영등포시대"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -10215,7 +10363,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -11230,7 +11378,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -11398,7 +11546,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -11436,7 +11584,7 @@
      "source": "뉴스1"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -11468,25 +11616,25 @@
    "exclude": false,
    "articles": [
     {
-     "title": "삼성동 대첩 벌였던 현대와 삼성, 10년만에 강남역서 사옥 대전",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzbU1fTXpwNEVHLXR4VWJEaTRNdzBoQk1JUmlvSklGVU84WXRTQW13NGtmUjJnUzRTSXhhQkN3UklGWkdUVWtsQS05RlF6RGxQR0phSTFmTEswb0REakZxcG1ITUF1b1hNZGpGa3NaenJ4LTlGaDNCbEkySUY5M1XSAXNBVV95cUxOb25hbVRZVmRsWjBRck01enpFbFpqd0k1ajRIRUFfLTl4bFp3Q0NUNUFfZXFLd0FyZTluMVlKcjkzQmpqLUp5MzVJWVZWb0hzN3hLODVQWGtmWjJhbV9fdTdOQlR5Qnc0c2Fqei1GYllTQUdj?oc=5",
-     "date": "2024-07-24",
-     "source": "땅집고"
+     "title": "삼성동 옛 한국감정원 부지에 38층 국제업무시설 들어선다",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54MTJGT05ndGY4Qnc5TGlmYlA1MzdROGdCS1pkWHRpUnZBN083M3lXYnI2RWhXcG1XRi1EdWNKczRRRDNHZ3FRbHhJWEdLWjkzRTVVbkZubjg5bHfSAWBBVV95cUxNWUZfYWd2S0lmM3JCbVEzaU5NVnpEdDNUVzZXTl9aZk5VQ3JtNTJDcFpDLWFLRS1pTF9zRXgtaDVSRjdrYURaNzFNNWlnX3k4STBMbk8xRk9GQTI0R3Vxd3E?oc=5",
+     "date": "2026-11-25",
+     "source": "연합뉴스"
     },
     {
-     "title": "[MK부동산 단신] 강남 삼성동 신축 사옥·오피스빌딩 용지",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKNmpBWXk1Vm5ka3ZyRlN2bm8yTE5ySDFYekNYNnFmMHFOX2kxcHhMdlZsbzA4MWhIVUpmaG5MSXdNZ2M1OW1ic0Mwc0hrRktJSzB0bmUwUHA?oc=5",
-     "date": "2025-05-23",
-     "source": "매일경제"
+     "title": "삼성동 개발 본격화…38층 국제업무시설 조성",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85V0VTekV3UGM1N1hVRi1sbUdRSlljNUZqa3g5UVpHWENmSWJVV3RWRTNQYjlLVmo3Y2dnVC1KcG9faE9pY25wUDl1UUtocl9fRm9vSDE2RE1abHZMZVRUY1pSSjdtQQ?oc=5",
+     "date": "2026-12-01",
+     "source": "딜라이브뉴스"
     },
     {
-     "title": "여기어때 \"삼성동 사옥 스마트오피스 구축…근무 유연화 지속\"",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SN2dQcUt3V1Y5NGY1U005bFJNMDVtOHJjT0JYTm1PemwtOEJyM1hSNFVELUNMUHlha1NNSkxkTjg4Q182bThCU1ZsWUphWHFUd1HSAVNBVV95cUxPNUlEcENTRDlvZ2NLNmI0UlVZUVdWWnAtSTJ5TnFQeEs0am1oRWNyaGstdVlqWUFEeC1vekFDdm0wM0VMMW5sUUIzdTN6dU9qc1FQMA?oc=5",
-     "date": "2022-07-26",
-     "source": "서울경제"
+     "title": "삼성동 옛 한국감정원 부지, 38층짜리 국제업무시설 짓는다",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HSVJvdlpyWm5STjlJRFQ0M05memloS1lXS25mdGlLUXBYX3dPR1phUFY4bXNnWVNKblV2XzQyVTd3VUF1WHNUcmRxR2hMdGxQZDNWS1d6Q2ROaEVVOWVTUVI5N1Y3S0s4RzAyN2ZB0gFzQVVfeXFMTkdHaldUMzR2UUxEZ3JfdEhITWpIZXdlVHRzblZzWFRlSnJjMEFDZG9QbktjT1ZHU01GUjlFelhPa0Vlb2xWQzNJUmFMbHBfZ3pIdlk4ckVjelJkQkZkRHlsRDFneEVzOW5tcFZSMnd3WVF6OA?oc=5",
+     "date": "2026-11-25",
+     "source": "한국일보"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -11747,7 +11895,7 @@
      "source": "문화일보"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -11791,7 +11939,7 @@
      "source": "문화일보"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -11835,7 +11983,7 @@
      "source": "문화일보"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -11879,7 +12027,7 @@
      "source": "문화일보"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -11948,7 +12096,7 @@
      "source": "경상일보"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -12196,7 +12344,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -12489,13 +12637,25 @@
    "exclude": false,
    "articles": [
     {
+     "title": "JYP, 고덕 신사옥 건립 철회…성내동 인근 건물 매입 추진",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUmEyZFJrRzZlRmFxNE56dTJ3WmYwTnk4YmtWdUllUUhIcTJkLVJyOWhJdkpSVDMyMmFBN3gtbUNDcG12OFJvZkxUZjcxNUU1cXlpLS16THN2WE5PYlZxUlJ3ZkNvMFZESzlQWXZqSXkwQTRYdEFsbmlzVm4wUF80Z0x1ZW1XbFFjM3NrWERHVHRPbW12ZjRXQ0ZUQ29lSWxXd1FPQnFMazJTNnplaEZzcUVIbUQyUjlYd0w5WU9sRmMwS0tXd2l2RHBGbVpkVTJmSkZEbjViREVvNWVWa1RvZ3owUjJkcFZ6VDhZMEx3UVlJQnliNXdj?oc=5",
+     "date": "2026-10-08",
+     "source": "데일리안"
+    },
+    {
      "title": "JYP ‘고덕 신사옥 백지화’에 서울시 발끈…책임공방 점입가경",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONkRfY0JSMWZWeW5QYi1saGh2Z2FYOGlKbHRoRjBZSjUzYWl6WlVtN2MxVjZLUVM1bW9INWlQV2U4MEhHVFNtWkhub2N6bC14NU1nT1F4YmZCdGNsbTRZcUI1T0l0SGhpcW5rQ2lsZkQ5aFM1dFFadTJRamJaSVZBRw?oc=5",
      "date": "2026-10-10",
      "source": "비즈한국"
+    },
+    {
+     "title": "“업무시설에 웬 다다미실?”…고덕 비즈밸리 준공 앞두고 수분양자 소송전",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iZjl6Q0tSXzlFNE9sU2J3U19YU0tZQUJBVmFib0xlc3AxNThUaURyN1BLc05jeEZtREUxa3pUV3JqUVlHdGZQMGIwMWhJTkxHdjFhRHl3?oc=5",
+     "date": "2025-02-15",
+     "source": "헤럴드경제"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -12526,7 +12686,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -12726,9 +12886,9 @@
    "public": false,
    "geocoded": true,
    "permit": "2026-08-03",
-   "start": null,
+   "start": "2026-11-11",
    "complete": null,
-   "stage": "착공 전",
+   "stage": "공사 중",
    "exclude": false,
    "articles": [
     {
@@ -12838,7 +12998,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -12870,13 +13030,25 @@
    "exclude": false,
    "articles": [
     {
+     "title": "한일 국제결혼 수요 급증… ‘데이리에’, 12월 강남 신사동에 상담·스튜디오 복합 오피스 오픈",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0bHhsZllNUEY3eXFaYlhRNklKbHZHVTg0Y1Y5RzROREhvdnQ3RHpNR1NFd2txc2oxZkNNYVg1SkNLeG04eG1FTnZhZFBlWks1Q3ktSWNFdnpJWVI2WHBWSFBLV0ozeC11c3NR0gFvQVVfeXFMT1dEbnNHZkd3YTJqYnN6eHNyNEFrV0ZwendLS011UVFWTVZWWlJxdnJ2dTFyRjdUZnBwbXFwZWJ0Q2NaRlAtbjFYdUl6aFo4T3NuOGhHaWdHaVFkTTJyOUJXWE5tRGgzUlZrSjRDOXV3?oc=5",
+     "date": "2026-12-11",
+     "source": "뉴스로드"
+    },
+    {
+     "title": "한일결혼정보회사 데이리에, 12월 서울 신사동 한국 오피스 오픈",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVm8yS0xoS0lvWlhISlVJRjlvMnhwdGFrZDRYWjUwVmJ6UlNqbWw4cjhidWRKdXRDaUJVdGkzVThjeUh1elFvMHJpWWp3QWNuSUlRUDNxX2E1N3ZaOUdudkJKVzhEeDZRV1loM3ZvNmNsUzREWGNKLWEwY3ctY1VpUQ?oc=5",
+     "date": "2026-12-11",
+     "source": "이데일리"
+    },
+    {
      "title": "[프라퍼티 로스터리] 신사동 도산공원 배후 감성 오피스 선호 지역 - SPI",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CSGlCX0NuX1lFTkJlSWJhRjV3WHRuMVJPdEZwT0tDeUl6M3dqNkF6VnFPNGoza296UjNnNHR6YXFRWVV3Qjhud0lUN3hFUjRIOTZDYTR1QVhPTmR6cDZaQXluQkozc0w5?oc=5",
      "date": "2026-04-20",
      "source": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -12907,7 +13079,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -12938,7 +13110,7 @@
    "stage": "공사 중",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -13067,15 +13239,9 @@
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OSHFyU0F5YUt1MWdmdlIzNVFmTUNkaVdEWUx4RW5fWHd6enlHWF9LOVRoVlVnLWNtMmZ2aGtsTUJwSnZMOUVDb3gxT2xOMlctdGRTNFo2YnlMc3k4U19kVU1ZeldvT01UU1FnRg?oc=5",
      "date": "2026-01-05",
      "source": "월간도시"
-    },
-    {
-     "title": "더와이즈그룹, 논현동 본사 사옥 부지 오피스 개발 재추진",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9WOUtHQ2hZZ0JPUGl2ZXVyLVBpZWlSREpuZEJodS14dXlHaHpUSnZTZkRVMVZDY00xdWZRR01Id0gybnZUV1h5UjR6bDJQWE5n?oc=5",
-     "date": "2026-03-10",
-     "source": "코어비트"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -13106,7 +13272,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -13137,7 +13303,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -13168,7 +13334,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -13199,7 +13365,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -13434,8 +13600,15 @@
    "complete": null,
    "stage": "착공 전",
    "exclude": false,
-   "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles": [
+    {
+     "title": "서울 강서구 등촌동 폐업 관광호텔, 업무시설로 탈바꿈",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iSDZpaXlURUhUdjNraTZvU1hfX2hDYXRDYlVUbV95N2NoU0xONWFHWW5TdXVCbUNheFo1UzNpQmoxb3F6UTA4MDBqa1VCMHhLWVl0a3l1RVl0eGlaTy1fSA?oc=5",
+     "date": "2023-11-09",
+     "source": "한국건설경제뉴스"
+    }
+   ],
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -13621,7 +13794,7 @@
    "stage": "공사 중",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -13659,13 +13832,19 @@
      "source": "ER 이코노믹리뷰"
     },
     {
+     "title": "가격 경쟁력 확보된 마곡지구!! ‘마곡나루역 최저가 오피스 보타닉 비즈타워’",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fYXBUWW9TckpaeDBJSTNaMDZ0R2lNNC03TjR2RjNQY1hZTFFsZXRvNXhocVI3RUZyQnBTWGV0REZIek5rY3BROEtLXzRzLUlIdHpVUHBjWG9ZZ3U0SVdzZXR5c09IaE9EWXZKTG5ibGI?oc=5",
+     "date": "2015-05-06",
+     "source": "나우뉴스"
+    },
+    {
      "title": "대기업 몰리는 마곡지구 마곡나루역 `마곡 더 랜드파크` 오피스, 상가 분양",
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Od0x4SXdRbzN4SjlrOEZZdG1UQWdQMnhPYkpsSHo3X2dQeUxZc01tSktweU9hdzF3ZzYyZGx0bHo5cDl3Y0FXdWk3ejFuZw?oc=5",
      "date": "2015-10-29",
      "source": "www.dt.co.kr"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -13766,13 +13945,19 @@
    "exclude": false,
    "articles": [
     {
+     "title": "‘역삼동 오피스’ 개발 본궤도… 넥슨게임즈 입주한다",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUWNpN0pKcG12T2NwbEF0eFIxRS14MC1oSUkzcjFSenFhWURHN0hiYVY2MWs2b0dnQlcwa1cwNFBPdU16WkJVaVB0Z25mM0IyR0NtQkJfUFVkZlZnejJEUmJJM0pmci10dURSSWRYc1FBNFNrYzRfYmJ0TkVqVVNjX0JWZEVsazF5M1pQSmVybGE1UGloU2s3c9IBrAFBVV95cUxOZ18zclR3VFZQaTNZSDBBaDBic1FYZjVUSGVFdzVfcHpDamZ1bjJYU2tNMi1Zc0RRdHc3bWRIOTFoSGxzbnNnYjhGMDhVRHVSX2UyNUdaNmFLZ2xUQXhzS1NUNU9nS3Jla3RMbWhGU2MwTzA5SWVKeU1jeWx1MlQ0MzdFbDRISlhjVC1xTDllbjMtMWxybnZpLVNDNHZoa1c4RUJiRkI2NmZuMTla?oc=5",
+     "date": "2026-03-13",
+     "source": "Chosunbiz"
+    },
+    {
      "title": "'부지 매입 구설수' KT에스테이트·라살운용…역삼동 오피스 재개발 추진",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwY1JucG9jNUFoajNVZHNYYnVyb1ZNbzZEQnp3OW1Wa1VQWnVUUFpRcDV1ZWpuTU9LWVp5aHZ1Ny1nQ2xUY3ItcXNtTFhQSXMtYjNUcnplcUExbk1PajBySXZidUxFOGo3X18weDV4eU4?oc=5",
      "date": "2024-12-02",
      "source": "연합인포맥스"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -13803,7 +13988,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -14114,7 +14299,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -14144,15 +14329,8 @@
    "complete": null,
    "stage": "착공 전",
    "exclude": false,
-   "articles": [
-    {
-     "title": "LX 논현동 오피스, 현물출자 리츠로 재건축 추진…'투게더개발리츠' 영업인가 신청",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYTZlMU5ONGd1THBTbXRpa2JwZEp6RHg0NExLWUR2WlNDV0EtYTFISzdrZ05reVZCNVdQTGpjX0FrY2IyMHpINm9ZeEFqOWoyRi1QaUZMLW8tQ1YzVnk2T3V0eVZoeWhzN0tTYXdQQWNKc0tnZ3BYRU5kSEYxNXBhU0FVT2ZLbzYwWDNwdlBzdHNCdWlVeFlJeGpIM3NPY0lwMlcyclo5MWdiSWJveXBQNlUxVXNpSnp1bFFiRTZ2a1UyeFA2emU0?oc=5",
-     "date": "2025-03-05",
-     "source": "딜북뉴스"
-    }
-   ],
-   "articles_checked": "2026-10-24",
+   "articles": [],
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -14190,7 +14368,7 @@
      "source": "영등포시대"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -14220,8 +14398,15 @@
    "complete": null,
    "stage": "착공 전",
    "exclude": false,
-   "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles": [
+    {
+     "title": "서울 강서구 등촌동 폐업 관광호텔, 업무시설로 탈바꿈",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iSDZpaXlURUhUdjNraTZvU1hfX2hDYXRDYlVUbV95N2NoU0xONWFHWW5TdXVCbUNheFo1UzNpQmoxb3F6UTA4MDBqa1VCMHhLWVl0a3l1RVl0eGlaTy1fSA?oc=5",
+     "date": "2023-11-09",
+     "source": "한국건설경제뉴스"
+    }
+   ],
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -14389,7 +14574,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -14420,7 +14605,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -14717,8 +14902,21 @@
    "complete": null,
    "stage": "착공 전",
    "exclude": false,
-   "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles": [
+    {
+     "title": "일자리 늘어나는 서울 강서구 오피스 시장 '들썩'",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BZGJkWFptcXZYRlB2WXI3RnhWWWhsQWhGdlhLcmlpUFJEc0lxNG12dFNGZ2NGX0tpTFpCR2FHM3NJVElJdm9Hb3ZXd21LQzVpZmJJUE1lQWpYMFlVVlVLRnZJaw?oc=5",
+     "date": "2021-06-29",
+     "source": "프라임경제"
+    },
+    {
+     "title": "서울 업무시설 거래량 1위 강서구 '마곡 아이파크 디어반' 주목",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3NEVkTGNzQ3ptYlNvT001YzFrZ0tGb0pJRVlyUDVGUFJRdjZZMnROYlhMT3JqOWFJOUtsbUdWZGZ4VTBWLWlZUWpvaThKQ0ppMF9QNzhidzRzbV9oTVBzWHp1SEw?oc=5",
+     "date": "2023-12-12",
+     "source": "국토일보"
+    }
+   ],
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -14811,7 +15009,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -14843,13 +15041,13 @@
    "exclude": false,
    "articles": [
     {
-     "title": "[단독]알짜 오피스 자산 강남파이낸스플라자, 리딩자산운용 품에 - 머니투데이",
+     "title": "[단독]알짜 오피스 자산 강남파이낸스플라자, 리딩자산운용 품에",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40c2ZSYmNjdlFDQlhtQ1RzQWFjc1drNjh0NUNYTm9NeXdodzUxVUtfYzI1SGtWaWFidkVHcWR6NzJyaWtTX1RWWGsxQlhuMGdWOXR2OFp6SldjVU0wanIyam1YQnBCMnBh0gFuQVVfeXFMTTdJVzFMaXJud2daRm52UVNBb3Bxb3cwNlNDaVJ4OWFhRjdjeDRkV3RfSjUzSkN4aGp3ZjRHTWgxb01UZ2FjeXNRWElrQ1RvNmp2WXVwTVZPYnNRVjVkMmV6N3Zyb0dydlRmc3ZyT1E?oc=5",
      "date": "2023-11-07",
      "source": "머니투데이"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -14879,8 +15077,15 @@
    "complete": null,
    "stage": "착공 전",
    "exclude": false,
-   "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles": [
+    {
+     "title": "서울 강서구 등촌동 폐업 관광호텔, 업무시설로 탈바꿈",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iSDZpaXlURUhUdjNraTZvU1hfX2hDYXRDYlVUbV95N2NoU0xONWFHWW5TdXVCbUNheFo1UzNpQmoxb3F6UTA4MDBqa1VCMHhLWVl0a3l1RVl0eGlaTy1fSA?oc=5",
+     "date": "2023-11-09",
+     "source": "한국건설경제뉴스"
+    }
+   ],
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -15112,7 +15317,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -15249,15 +15454,8 @@
    "complete": null,
    "stage": "착공 전",
    "exclude": false,
-   "articles": [
-    {
-     "title": "\"잠실동 상가·삼성동 오피스텔, 10월부터 허가없이 살 수 있다\" - 머니투데이",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtTjZOQUUwM1BTQ1lpMm9rd2QzczZhbzUxcHVsRDZyeEhsaHJzTkhHZXJORlVKY0NFczVDbVlORGNvNjl3R2RsZC1oX0RzQTlsV1JHTVUxaGFiQTZhQU1mc3V5SXpnTTViNUHSAW9BVV95cUxNMnVDQ0tsNFNOWlRuMk5POW1lQVRVNkVoSEFObndCQ0tVSTR4MnFLWFYzT196M2h3aWdQMHcwYTlKTlFuOXdvaTBMVjhaOWd6ZlBKU1Y2b2l0RWs0dDJXUzNyYkRpeHQ1TklkV2x2Sjg?oc=5",
-     "date": "2023-06-09",
-     "source": "머니투데이"
-    }
-   ],
-   "articles_checked": "2026-10-24",
+   "articles": [],
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -15288,7 +15486,7 @@
    "stage": "공사 중",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -15319,7 +15517,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -15350,7 +15548,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -15381,7 +15579,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -16009,15 +16207,9 @@
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OSHFyU0F5YUt1MWdmdlIzNVFmTUNkaVdEWUx4RW5fWHd6enlHWF9LOVRoVlVnLWNtMmZ2aGtsTUJwSnZMOUVDb3gxT2xOMlctdGRTNFo2YnlMc3k4U19kVU1ZeldvT01UU1FnRg?oc=5",
      "date": "2026-01-05",
      "source": "월간도시"
-    },
-    {
-     "title": "더와이즈그룹, 논현동 본사 사옥 부지 오피스 개발 재추진",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9WOUtHQ2hZZ0JPUGl2ZXVyLVBpZWlSREpuZEJodS14dXlHaHpUSnZTZkRVMVZDY00xdWZRR01Id0gybnZUV1h5UjR6bDJQWE5n?oc=5",
-     "date": "2026-03-10",
-     "source": "코어비트"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -16048,7 +16240,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -16563,6 +16755,37 @@
    "conv": true
   },
   {
+   "id": 1000000000000000989108,
+   "name": "파비오더씨타",
+   "kind": "용도변경",
+   "sido": "경기",
+   "sigungu": "수원시 팔달구",
+   "sgg_code": "41115",
+   "dong": "인계동",
+   "zone": "수도권",
+   "lat": 37.2608739920305,
+   "lng": 127.032183492725,
+   "gfa": 80794,
+   "office_ratio": 0.22,
+   "ratio_n": 2,
+   "floors": "",
+   "bjd": "14100",
+   "plat_gb": "0",
+   "bun": "1125",
+   "ji": "0001",
+   "addr": "경기도 수원시 팔달구 인계동 1125-1번지",
+   "public": false,
+   "geocoded": true,
+   "permit": "2026-07-06",
+   "start": null,
+   "complete": null,
+   "stage": "착공 전",
+   "exclude": false,
+   "articles": [],
+   "articles_checked": "2026-12-23",
+   "conv": true
+  },
+  {
    "id": 1000000000000000988602,
    "name": "수원시 팔달구 인계동 업무시설",
    "kind": "용도변경",
@@ -16838,7 +17061,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -16869,7 +17092,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -16900,7 +17123,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -16931,7 +17154,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -16962,7 +17185,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -17130,7 +17353,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -17192,7 +17415,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -17223,7 +17446,7 @@
    "stage": "공사 중",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -17253,15 +17476,8 @@
    "complete": null,
    "stage": "착공 전",
    "exclude": false,
-   "articles": [
-    {
-     "title": "애경그룹 '홍대시대' 활짝…동교동 신사옥 입주",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10UllSOWNMeEpObWlZLVFUZU9HaUJEeHJUcHBBU05hRzJtWlJZZGhYdl92b3pkTm1MTjRLenlxME9pQ0pvUUJiaVg5N09MVktnbHpFWFY4d19YZWR4UG5xdWkyNHlNVkRsMlE?oc=5",
-     "date": "2018-08-21",
-     "source": "서울파이낸스"
-    }
-   ],
-   "articles_checked": "2026-10-24",
+   "articles": [],
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -17435,7 +17651,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -17466,7 +17682,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -17497,7 +17713,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -17764,7 +17980,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -17796,13 +18012,25 @@
    "exclude": false,
    "articles": [
     {
-     "title": "[단독] 대웅제약, 삼성동 본사부지 호텔·오피스 복합개발 추진",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nUndyX1JWQV8tUHVscmdVekhaLVdjOFM1ZWVSNjRhVXJNWGR1bE1kMndWeEdpbWZiRC1PbjFzVkFnWWhUM29hNXJtdENIbFVBWVA3WVo2Q1VqRm1hcFg4YlZ3bS1tLW1ZUWtLQ0xjSdIBc0FVX3lxTE9VdTNfRWE5Wk16TFhFUDZxSXI2WUxrcFFncFVSS1YzSURwTDFSTm5wMHhpMml5S0VjYkxCc21mYXlhQVRnWHdpeEJrdTFvSTNpVGFxTnA2VzlURHNaODBzeGJtYzZHdlkyNWNkOEVqeDJfTFE?oc=5",
-     "date": "2026-06-01",
-     "source": "데일리한국"
+     "title": "삼성동 옛 한국감정원 부지에 38층 국제업무시설 들어선다",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54MTJGT05ndGY4Qnc5TGlmYlA1MzdROGdCS1pkWHRpUnZBN083M3lXYnI2RWhXcG1XRi1EdWNKczRRRDNHZ3FRbHhJWEdLWjkzRTVVbkZubjg5bHfSAWBBVV95cUxNWUZfYWd2S0lmM3JCbVEzaU5NVnpEdDNUVzZXTl9aZk5VQ3JtNTJDcFpDLWFLRS1pTF9zRXgtaDVSRjdrYURaNzFNNWlnX3k4STBMbk8xRk9GQTI0R3Vxd3E?oc=5",
+     "date": "2026-11-25",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "삼성동 옛 감정원 부지에 38층 국제업무시설 조성",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14UTNaUDBJX1VMZmF0amt6X0tMTlNhRVB0LUp6cnA4cVY2Nkx2OS1BRlhYcXF0bzktbWhqZXpIREsyY1IxV2FwODM1M0Y1M0RYWnc3LWZFMVZlbE5iUzMwZnFDSHY0TDFMMFVUa2JwdXZ4TEt5ZGfSAWZBVV95cUxOZWdNdDk1ZmRIT0M2UVd4ZXdVZnNlemtrSjI2b3NyR2U3NGJ3TmczRmtwNEhrLURBU1RRMlVOUHZJUV9BN0pxbFQtTWlVcU54R3IwRmFKMWdvd2dkbEtuUEFEdGR6SEE?oc=5",
+     "date": "2026-11-26",
+     "source": "동아일보"
+    },
+    {
+     "title": "삼성동 개발 본격화…38층 국제업무시설 조성",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85V0VTekV3UGM1N1hVRi1sbUdRSlljNUZqa3g5UVpHWENmSWJVV3RWRTNQYjlLVmo3Y2dnVC1KcG9faE9pY25wUDl1UUtocl9fRm9vSDE2RE1abHZMZVRUY1pSSjdtQQ?oc=5",
+     "date": "2026-12-01",
+     "source": "딜라이브뉴스"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -17957,7 +18185,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -18379,7 +18607,7 @@
    "stage": "공사 중",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -18534,7 +18762,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -18565,7 +18793,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -18598,15 +18826,9 @@
    "articles": [
     {
      "title": "충정로역 2호선 인근 공동주택 299가구·업무시설 공급…마포로5구역 정비 속도",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mZXlZTWVpVEp0eW53ajYxYUJ2UFNNUnlLcWpLa3ZIUHVpT1lQbTBFVmp1bHpHeXJSTnFhWDM2SnJGSENrY1NqY1pobE5uVEdOcWNpamY0VEhrQQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zQkVLYTA0aTVRbUMwTURqOXhRZW9weXVFUWh4QWZzUXFiTlFRQTVIQWRBZWFkMlAxbjlpQzVucTJuSWZDOHlGZE90bDQ2VDJnYlI0bFI1WFdxcVlyenR4aHVR?oc=5",
      "date": "2023-09-21",
-     "source": "파이낸셜뉴스"
-    },
-    {
-     "title": "[위클리 거래]충정로역 더블역세권 오피스텔.. 서대문구 합동 '충정로대우디오빌', 3.1억 원에 매매 완료",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1WclQ5aGVzdGFIZmk5OElTTjduZ1JkRExVWGl0d2hUUkd2Wnk2STJ5REQ1OHBWOWpRYnNGcWpCLVg5dzREYmtZQlA4NkIxZVU?oc=5",
-     "date": "2016-02-18",
-     "source": "Daum"
+     "source": "뉴스1"
     },
     {
      "title": "충정로역 인근에 연면적 9만9000㎡ 규모 업무시설·공동주택 건립",
@@ -18615,7 +18837,7 @@
      "source": "iheadlinenews.co.kr"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -18641,9 +18863,9 @@
    "public": false,
    "geocoded": true,
    "permit": "2026-06-17",
-   "start": null,
+   "start": "2026-11-27",
    "complete": null,
-   "stage": "착공 전",
+   "stage": "공사 중",
    "exclude": false,
    "articles": [],
    "articles_checked": "2026-10-25",
@@ -18770,7 +18992,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -19224,7 +19446,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -19255,7 +19477,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -19286,7 +19508,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -19553,7 +19775,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -19801,7 +20023,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -19833,16 +20055,16 @@
    "exclude": false,
    "articles": [
     {
-     "title": "도약하는 애경그룹, 42년 만에 홍대 '애경타워'로 사옥 이전",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VNXRYUDhCQ0hvQXIwb2VldEVCTlB1WW5zTzNfQzhWdlhfWUJWbFRHRkpobU03WWppOUhieTMxam5tNk01cDh6X1dKTW5YTHNNRm1TbUtJdjYwY2xk?oc=5",
-     "date": "2018-08-21",
-     "source": "뉴스핌"
-    },
-    {
      "title": "애경그룹 통합사옥 홍대 `애경타워`로 이전",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xbUd2bjlBMnhfcnZWNGNmNWgwUjJ1RGpOQWpmdWM1MVlJU3RvVTZ5NUxOSktrOUpYOTgxNnhMeUtCRGZSdk4tdnJwYUVwRHpDT2RpWm5naXJxakQxVW45UGFVbFpEWlA0bnc5R0FR?oc=5",
      "date": "2018-08-21",
      "source": "부산일보"
+    },
+    {
+     "title": "도약하는 애경그룹, 42년 만에 홍대 '애경타워'로 사옥 이전",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VNXRYUDhCQ0hvQXIwb2VldEVCTlB1WW5zTzNfQzhWdlhfWUJWbFRHRkpobU03WWppOUhieTMxam5tNk01cDh6X1dKTW5YTHNNRm1TbUtJdjYwY2xk?oc=5",
+     "date": "2018-08-21",
+     "source": "뉴스핌"
     },
     {
      "title": "애경그룹, 홍대 신사옥 ‘애경타워’ 순차 입주…쇼핑몰AK&홍대 31일 오픈",
@@ -19851,7 +20073,7 @@
      "source": "www.iheadlinenews.co.kr"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -20013,7 +20235,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -20137,7 +20359,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -20218,37 +20440,6 @@
      "source": "한국경제"
     }
    ],
-   "articles_checked": "2026-10-25",
-   "conv": true
-  },
-  {
-   "id": 1000000000000000963718,
-   "name": "파비오더씨타",
-   "kind": "용도변경",
-   "sido": "경기",
-   "sigungu": "수원시 팔달구",
-   "sgg_code": "41115",
-   "dong": "인계동",
-   "zone": "수도권",
-   "lat": 37.2608739920305,
-   "lng": 127.032183492725,
-   "gfa": 80794,
-   "office_ratio": 0.22,
-   "ratio_n": 2,
-   "floors": "",
-   "bjd": "14100",
-   "plat_gb": "0",
-   "bun": "1125",
-   "ji": "0001",
-   "addr": "경기도 수원시 팔달구 인계동 1125-1번지",
-   "public": false,
-   "geocoded": true,
-   "permit": "2026-06-05",
-   "start": null,
-   "complete": null,
-   "stage": "착공 전",
-   "exclude": false,
-   "articles": [],
    "articles_checked": "2026-10-25",
    "conv": true
   },
@@ -20442,7 +20633,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -20573,7 +20764,7 @@
    "stage": "공사 중",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -20773,7 +20964,7 @@
      "source": "글로벌이코노믹"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -21034,7 +21225,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -21127,7 +21318,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -21157,15 +21348,8 @@
    "complete": "2026-08-31",
    "stage": "준공",
    "exclude": false,
-   "articles": [
-    {
-     "title": "현대산업개발 ′마곡 아이파크 디어반′, 녹지 공간 풍부 ′워라밸′ 가능 업무시설로 눈길",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qQWlIcHNMZzJ3WHFISEN3eWthOFoyenVPT19UVHN0Z1RNMWJ4WUNKTlJ2UGdSWXVwaVJrVzBvU2NqVHEzSG40dTVJSHFLVElDb1FSTVRtSGJ5Z2o4cWRwWVNERjVRSV9JQUYzYTd6SGRXVFY3dmc?oc=5",
-     "date": "2024-12-30",
-     "source": "일요주간"
-    }
-   ],
-   "articles_checked": "2026-10-24",
+   "articles": [],
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -21196,7 +21380,7 @@
    "stage": "공사 중",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -21351,7 +21535,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -21412,8 +21596,15 @@
    "complete": null,
    "stage": "착공 전",
    "exclude": false,
-   "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles": [
+    {
+     "title": "2000억 짜리 부산 새 중구청사, 청년센터·공유오피스 품는다",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR1RtSXhuUHVaTnZmUlRIaHNmYnZlS1VFYlE0bERmNkxXWGFLbE5GMTdFYTE2MDFJUnVyYjZrNHhRNkNuejc5LTVobjhqbEhSUVctOWtqaGtlN0ExaGdpRmxsVnpvel9KbXJOUDVYTy1TRzB0MDNMYlBDSkI0WVF3aHc1dmF0V2FfYi1GUnVn?oc=5",
+     "date": "2023-08-03",
+     "source": "국제신문"
+    }
+   ],
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -21444,7 +21635,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -21630,7 +21821,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -21661,7 +21852,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -21692,7 +21883,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -21723,7 +21914,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -21928,7 +22119,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -22274,9 +22465,15 @@
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ST2dWeWNBZE9LRlpEb0VJM2RfNW8xV1ZiZFNOSjRZdXFhTjJQUU1veXN3QlFsYkt4cEVGVXlXQkdzT3BCUnQ1bVVB?oc=5",
      "date": "2026-03-21",
      "source": "브런치"
+    },
+    {
+     "title": "마곡 대장주 10년만에 바뀌나…오피스텔 전환 '롯데캐슬 르웨스트' 기대 폭발",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00Zkl3RmhDcGZDaWtDRW1LenhFUVg5TGVYRThiRExjWW5yZHBCVG41X1RNblZDTzNWMTlwU1NNc012WF9Sc09RdnV2NWRzQ3JaakMzMktCVzhZanJ5cWhtRTQ0Zk1GSm4zc21LQVpOa3BCUUpVOXF0dWlFb0ZDc2PSAXNBVV95cUxQMGJNOU90ajBpcDIwZEZ6Q054N1VheWVoVU10RXQwWVJCTXFhNFpJc0hZYkVIVWJzaUptLTFMemhYSldPNTJVQWNHRjEwS1hRZWRqWXdNdkNGOXlEdkNWNTNFd0tHNUtDclR5OHFxOWZZaGJn?oc=5",
+     "date": "2025-01-10",
+     "source": "땅집고"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -22307,7 +22504,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -22431,7 +22628,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -22462,7 +22659,7 @@
    "stage": "공사 중",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -22494,9 +22691,9 @@
    "exclude": false,
    "articles": [
     {
-     "title": "태영건설, 마곡에 '축구장 3개 규모' 업무시설 '원그로브' 준공",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BTnZPS19TWElldjFCaVZhWjE1Wno5VDgtVmkxNUVuQjlvc1RlMVE3Q2FDcVhVY0pIa0gtZ2U0akx3T3Z4MG51WkgzN1RWcVZmRG5jUXpQdzRtRVHSAWBBVV95cUxPRmFLVHlFS0pNUXp6Z2RkU1lRem9GQ2VEbGN0dzdZRmh6WTIwZDBzRXU4Mmk2Wl9Uc25TbWxENHVxS0dWY2ZmVExPX3RxcTllN2o1S0h3Wl9uSVRrWk5Jc3U?oc=5",
-     "date": "2024-09-26",
+     "title": "이지스자산운용, 마곡 원그로브 오피스 임차 순항",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Nd2Z5bERDbEJLSU5IaTZ6cThkVjI0TF9wQzlGcEY4Y0czTzY0VWVCZ2Q5enlmYW1jZXljamlsQnlucnNJRGZSVFlBSmtCaXR6cGVWYjJ4YW9jVEnSAWBBVV95cUxPcHg0TVNPUlR3dnd2bk9fWnBFOUVTQnhYSWFjOGt6Y1JTc1BoSGo5N01lQzZpaGczMEpFS3EzcVhTRTlGcGFBRDN3dFhaby0yUEFrOEotWnl5clFtYVk4RnM?oc=5",
+     "date": "2024-09-30",
      "source": "연합뉴스"
     },
     {
@@ -22506,13 +22703,13 @@
      "source": "마켓인"
     },
     {
-     "title": "이지스운용, 인비트로스와 마곡 원그로브 오피스 임차계약 체결",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wMUJoTmc3SVV0dllEOVpqOHhfRklsZUxvanF2c0RRejdkR2tJNWVGVm1ySEtoMmhkakVkQU1vQW56amZRaFhqZDd6YzV0cGV1WHQ1dVk2dERUc2JxaGhSelIzNkd0X05QbWs3WHRMXzg?oc=5",
-     "date": "2024-09-30",
-     "source": "시장경제신문"
+     "title": "태영건설, 마곡에 '축구장 3개 규모' 업무시설 '원그로브' 준공",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0yU0RzZ3pWTXppcXZFbUFVWkROdGQwZUNxU1FJSFJDbTFEc29Wd1ZKTl9GRnZGN2dSeUNWUDQxb2l5OW5CYWpQUkdOWHBoWDNI?oc=5",
+     "date": "2025-04-04",
+     "source": "매일경제 마켓"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -22687,25 +22884,25 @@
    "exclude": false,
    "articles": [
     {
-     "title": "강남구, 상업·업무시설 밀집 신사역 앞 공영주차장 조성…“유휴 부지 활용”",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LaU5Yc2Qya2xPaDhGM2tsMVdQdUVXVGtpdlRyM2g4QjhVN3VNa0xBWngyclRBdVpGWVNUMUwtVnQ3ck9wbnVCNl9LdTBaaXBH?oc=5",
-     "date": "2026-06-10",
-     "source": "문화일보"
+     "title": "한일 국제결혼 수요 급증… ‘데이리에’, 12월 강남 신사동에 상담·스튜디오 복합 오피스 오픈",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0bHhsZllNUEY3eXFaYlhRNklKbHZHVTg0Y1Y5RzROREhvdnQ3RHpNR1NFd2txc2oxZkNNYVg1SkNLeG04eG1FTnZhZFBlWks1Q3ktSWNFdnpJWVI2WHBWSFBLV0ozeC11c3NR0gFvQVVfeXFMT1dEbnNHZkd3YTJqYnN6eHNyNEFrV0ZwendLS011UVFWTVZWWlJxdnJ2dTFyRjdUZnBwbXFwZWJ0Q2NaRlAtbjFYdUl6aFo4T3NuOGhHaWdHaVFkTTJyOUJXWE5tRGgzUlZrSjRDOXV3?oc=5",
+     "date": "2026-12-11",
+     "source": "뉴스로드"
+    },
+    {
+     "title": "한일결혼정보회사 데이리에, 12월 서울 신사동 한국 오피스 오픈",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVm8yS0xoS0lvWlhISlVJRjlvMnhwdGFrZDRYWjUwVmJ6UlNqbWw4cjhidWRKdXRDaUJVdGkzVThjeUh1elFvMHJpWWp3QWNuSUlRUDNxX2E1N3ZaOUdudkJKVzhEeDZRV1loM3ZvNmNsUzREWGNKLWEwY3ctY1VpUQ?oc=5",
+     "date": "2026-12-11",
+     "source": "이데일리"
     },
     {
      "title": "[프라퍼티 로스터리] 신사동 도산공원 배후 감성 오피스 선호 지역 - SPI",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CSGlCX0NuX1lFTkJlSWJhRjV3WHRuMVJPdEZwT0tDeUl6M3dqNkF6VnFPNGoza296UjNnNHR6YXFRWVV3Qjhud0lUN3hFUjRIOTZDYTR1QVhPTmR6cDZaQXluQkozc0w5?oc=5",
      "date": "2026-04-20",
      "source": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스"
-    },
-    {
-     "title": "강남구 신사동 오피스·먹자상권 5층 빌딩 61억원",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56NHZHNWo4YXVkTVN4SFJBSm9Hb1lJY1djQUJndHJXU283RUVxZ2hfOE1NdVUwcjZzcVJ2RjJ1TVB2dUw4T1hJdmRqQzFkMDFkVWNUNXZBWWdiS2xaazlubjMtVXliNTNja2RRbXE1YTVxU03SAXNBVV95cUxOejR2RzVqOGF1ZE1TeEhSQUpvR29ZSWNXY0FCZ3RyV1NvN0VFcWdoXzhNTXVVMHI2c3FSdkYydU1QdnVMOE9YSXZkakMxZDAxZFVjVDV2QVlnYktsWms5bm4zLVV5YjUzY2tkUW1xNWE1cVNN?oc=5",
-     "date": "2022-06-21",
-     "source": "땅집고"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -22799,6 +22996,12 @@
    "exclude": false,
    "articles": [
     {
+     "title": "방배동 내방역 역세권 개발 속도…256가구·업무시설 조성",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2czdPVm5XYXlGdm81d3NLeDlyUHRvVEtLYko5UUtvOFpPZTZuNENvcURlOXdxcVY1ZFZJaGFwUnR2QV9idFZScUdmQ0pxUHU2UzdoQ1ViZXBaQQ?oc=5",
+     "date": "2026-12-04",
+     "source": "한국경제"
+    },
+    {
      "title": "부동산플래닛, 방배동 오피스 ‘청남빌딩’ 매각 주관…6월 말 입찰 진행",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9wNW5iZzhudHBfUV9YZWlGRllqeV9paGRyT2l4cDFsczVFaEdISWxOVktGd1llRWpjUDZEd2QySmRtMmQ0WVZsUU9tRVNianYwNGlwT0h5YjU5c0lzMDJjcFRxOGktU3gxU2JHT2hxZ1JsbVNEYzlNZnllcGU?oc=5",
      "date": "2026-05-21",
@@ -22811,7 +23014,7 @@
      "source": "스포츠경향"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -23159,7 +23362,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -23427,7 +23630,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -23551,7 +23754,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -23582,7 +23785,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -23775,7 +23978,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -24131,7 +24334,7 @@
    "stage": "공사 중",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -24510,7 +24713,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -24846,7 +25049,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -24877,7 +25080,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -24908,7 +25111,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -25001,7 +25204,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -25125,7 +25328,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -25280,7 +25483,7 @@
    "stage": "공사 중",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -25541,7 +25744,7 @@
      "source": "데일리안"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -25585,13 +25788,13 @@
      "source": "매일경제"
     },
     {
-     "title": "서울시, 여의도 금융업무시설·군자 관광호텔 건립 본격화",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1EQXkwbXh3Zmgtbm5ZS1R4VmpUT0wtcHl4ajI2aXpKZE53MTF5em0xWkxKcGNKbXZ6ZzZ2M2VLS0M5bW9hQ3MyRWhRdzFVMXZKQ0pUSVhBWHB1dw?oc=5",
+     "title": "[아유경제_부동산] 여의도 미래에셋증권빌딩, 지상 31층 금융업무시설로 탈바꿈… 군자역엔 관광호텔 조성",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mMFA1RGFDSnNDYldURjBtRVZydXRTbW1NbGtXdHIwQVV2M2d3Q29TSkstdTRZQ1BvdUJPRlJPVVhPT0hOWlJTaFhKNFhabVhIWDA2OEE0NWZJRUlCODYtYTNFNXFuRnRC?oc=5",
      "date": "2026-05-27",
-     "source": "브릿지경제"
+     "source": "areyou.co.kr"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -25839,7 +26042,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -25870,7 +26073,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -25933,25 +26136,25 @@
    "exclude": false,
    "articles": [
     {
-     "title": "미래에셋생명, 여의도 떠나 '신공덕 아이파크 오피스동'에 둥지 튼다",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUXBlY2hNZjFUWkNwaHNuTjJCdm9xVjlOWV9feUx2dm8zUUNEd3ZqUEtaTWhQdWFXelU1ZzNwZGZFOTN4ZmxoWjVuOHBaM2pBLV85dmI2RXlwUnFMYlBtX09uanl2NmFyTXJ6YXk0VVBtN3o4MkJOM2tneVp6TXJZOUdyOEhVZk9WNWhsb2xnTWVWUEtlZWJRSzd2V21WMDk4LVRuWEh1cVltWUNNRGtDRW45NmdvdGtV?oc=5",
-     "date": "2026-02-06",
-     "source": "딜북뉴스"
-    },
-    {
      "title": "“얼마에 팔릴까?”…초역세권 ‘신공덕 아이파크 오피스동’ 매물로 나온다",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wN0JkdVd1YlRJa05QRV8tdWpZMVpDZzV0ajZnUnE2Qm5pd0FVNGhLZEZGck9jVjFpZGR2WVZNYUNsTGg4WVRSZ1k3bFFWcEljWWh0REpNVlM0aWhjUUs3blNnRVprM0JpNktYRVRn?oc=5",
      "date": "2024-11-06",
      "source": "아시아투데이"
     },
     {
-     "title": "공덕역 신축 오피스 공급, 신공덕 아이파크 오피스동 매각",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vUnlyOVFMVWt6dTdBc0FRS2w5bTF0SFd3ZVJfZGhrd0IxQWx1N0RLdWNQVEVTTmcyd0luODdIVU5SUmtrck9JV0VERnlWbm1lZXR0UjdkcXNMelhHZnZib2dOSE8?oc=5",
-     "date": "2024-11-06",
-     "source": "국토일보"
+     "title": "내년 7월 준공 앞둔 '신공덕 아이파크 오피스동' 매물로",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUHN4Q0dXU0VXZzJkS0hSQ1BFdW53S0VwVmZhWXRKckl3YzRUNDRDOHlHSlpWejVNb1YzaTl6LWg0Zm0zT1NSWWpUdWgxZ0M0bUxTNTM5Rk5uVGVLZnVjTXpJc2FTdFJyMUU2S0JpdUZrWGliVlpaX2g3NkJtLTJWZU9iTVRieHRqbzN6TFIxbEJ6VmZmNUNubVQ4TnA?oc=5",
+     "date": "2024-11-08",
+     "source": "딜북뉴스"
+    },
+    {
+     "title": "신공덕 아이파크 오피스동 선매각 [fn마켓워치]",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jSUtvRkktZGVnVW5mdi03WU9yYjQ1TUFwYkRKLUFlc0dGeE1reDJLT1RBMTk5X2NjUTBEMGg2S3czNFB6WlBQZ0JLcXpRaUstR19ENEZmaVg2UQ?oc=5",
+     "date": "2024-10-22",
+     "source": "파이낸셜뉴스"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -26051,7 +26254,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -26082,7 +26285,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -26113,7 +26316,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -26250,7 +26453,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -26312,7 +26515,7 @@
    "stage": "공사 중",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -26474,7 +26677,7 @@
    "stage": "공사 중",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -26505,7 +26708,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -26536,7 +26739,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -26567,7 +26770,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -26660,7 +26863,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -26753,7 +26956,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -26783,15 +26986,8 @@
    "complete": "2026-04-30",
    "stage": "준공",
    "exclude": false,
-   "articles": [
-    {
-     "title": "‘오산역 퍼스트원’ 상가·오피스 홍보관, 선착순 분양...오산역 복합환승센터 바로 앞",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwcE9VbGRQX0xlQTJDU0dMQ3llU2NOWkFBUS1jLS1wVGVvUTByY1VLdFBIdFFpMWhVQlNWZTNNa05NZHZNZ2VkdzNTU2FWTkFmcU95MEhrcjU5bU5BNTJrdWx6V2o5NFdweUZtLQ?oc=5",
-     "date": "2024-09-17",
-     "source": "경상일보"
-    }
-   ],
-   "articles_checked": "2026-10-24",
+   "articles": [],
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -26860,7 +27056,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -26891,7 +27087,7 @@
    "stage": "공사 중",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -26922,7 +27118,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -27090,7 +27286,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -27408,7 +27604,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -27439,7 +27635,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -27475,15 +27671,9 @@
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OSHFyU0F5YUt1MWdmdlIzNVFmTUNkaVdEWUx4RW5fWHd6enlHWF9LOVRoVlVnLWNtMmZ2aGtsTUJwSnZMOUVDb3gxT2xOMlctdGRTNFo2YnlMc3k4U19kVU1ZeldvT01UU1FnRg?oc=5",
      "date": "2026-01-05",
      "source": "월간도시"
-    },
-    {
-     "title": "더와이즈그룹, 논현동 본사 사옥 부지 오피스 개발 재추진",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9WOUtHQ2hZZ0JPUGl2ZXVyLVBpZWlSREpuZEJodS14dXlHaHpUSnZTZkRVMVZDY00xdWZRR01Id0gybnZUV1h5UjR6bDJQWE5n?oc=5",
-     "date": "2026-03-10",
-     "source": "코어비트"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -27514,7 +27704,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -27552,7 +27742,7 @@
      "source": "영등포시대"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -27583,7 +27773,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -27645,7 +27835,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -27676,7 +27866,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -28036,7 +28226,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -28074,7 +28264,7 @@
      "source": "영등포시대"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -28105,7 +28295,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -28304,7 +28494,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -28335,7 +28525,7 @@
    "stage": "공사 중",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -28366,7 +28556,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -28495,15 +28685,9 @@
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OSHFyU0F5YUt1MWdmdlIzNVFmTUNkaVdEWUx4RW5fWHd6enlHWF9LOVRoVlVnLWNtMmZ2aGtsTUJwSnZMOUVDb3gxT2xOMlctdGRTNFo2YnlMc3k4U19kVU1ZeldvT01UU1FnRg?oc=5",
      "date": "2026-01-05",
      "source": "월간도시"
-    },
-    {
-     "title": "더와이즈그룹, 논현동 본사 사옥 부지 오피스 개발 재추진",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9WOUtHQ2hZZ0JPUGl2ZXVyLVBpZWlSREpuZEJodS14dXlHaHpUSnZTZkRVMVZDY00xdWZRR01Id0gybnZUV1h5UjR6bDJQWE5n?oc=5",
-     "date": "2026-03-10",
-     "source": "코어비트"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -28541,7 +28725,7 @@
      "source": "영등포시대"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -28801,15 +28985,9 @@
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OSHFyU0F5YUt1MWdmdlIzNVFmTUNkaVdEWUx4RW5fWHd6enlHWF9LOVRoVlVnLWNtMmZ2aGtsTUJwSnZMOUVDb3gxT2xOMlctdGRTNFo2YnlMc3k4U19kVU1ZeldvT01UU1FnRg?oc=5",
      "date": "2026-01-05",
      "source": "월간도시"
-    },
-    {
-     "title": "더와이즈그룹, 논현동 본사 사옥 부지 오피스 개발 재추진",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9WOUtHQ2hZZ0JPUGl2ZXVyLVBpZWlSREpuZEJodS14dXlHaHpUSnZTZkRVMVZDY00xdWZRR01Id0gybnZUV1h5UjR6bDJQWE5n?oc=5",
-     "date": "2026-03-10",
-     "source": "코어비트"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -28853,7 +29031,7 @@
      "source": "비즈니스포스트"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -28959,7 +29137,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -28990,7 +29168,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -29114,7 +29292,7 @@
    "stage": "공사 중",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -29307,7 +29485,7 @@
      "source": "영등포시대"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -29463,25 +29641,25 @@
    "exclude": false,
    "articles": [
     {
-     "title": "[세종파이낸스센터 2차 분양] 차별화된 특급오피스…안전성 높이고 수익률 극대화",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIc0lyOENRVnJ6SzNDb0lCTlhSLTZCV3Boc1AxTU03elI1UVQ3X0pNOUt4OGNyUkd3czNFZVkxNmE1eFhvbk9NMTJGWDhHdVYwT3E2VzVmQ1Y5Y1hEcEdPRlJlZUdubkE?oc=5",
-     "date": "2016-02-28",
-     "source": "금강일보"
-    },
-    {
-     "title": "[세종시 분양] 프리미엄 상업업무시설 ‘세종파이낸스센터’",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GVEJZeWxxeWN6dEU4am43TkpjN01DVUxXWkdSdXllLUJGS2dMZFpFdmh0SU9rV0ZZekFWbk5mcGNOTkJMNVktZXhjMi1xUldTWndhemZsRHBXRUdkcERlVXpvX3pmdzVZMWRsbkRobmo?oc=5",
-     "date": "2015-05-15",
-     "source": "굿모닝충청"
-    },
-    {
      "title": "충남권 최대 상업·업무시설 '세종파이낸스센터' 5일 공개",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55bTNWbndWbE93dnhnWlBlaTJXNmhwdFN1aDlBZEdxSlF2Q1ZfbGRvQWFKYU9ib1VyTnA0TnpQdGNjOG1iS0h0OV9IN2tWb2dnc1BaM19fazdBei1GWXZkS0o0X2pxVnlTSnc?oc=5",
      "date": "2015-06-03",
      "source": "서울파이낸스"
+    },
+    {
+     "title": "세종파이낸스센터 5일 분양오피스시장에 '도전장'",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5RNV95d2oyWDNoSm9EbnRKNkswVlBvRFp6VlN4YzJ3RmtvSUdRYjljczRYbTR2blJuT2MyakJjSWItUUNHVkZ1dEJzeHhkRGwxUkItZXdsYTB4c0p1Q05yUFlXT3NXZVMzWnBLVURXWWlkMW1mSTlaR0c2d9IBgAFBVV95cUxOdFhZOGplNkZURTduRE5waFBZbkI0T3p2WTNpUS0wSzRQdWlZZjdLX2dzVVhHV2U1Y3lXZzVaM0dFa2JjUWNzNmNsQ0tnVkV2MkdNdUI5TjJJbHFLSmJVTEtBR3cwZlN3TDRNMXFMUEdWbHpnQlJZbk1QU3BIREdOSA?oc=5",
+     "date": "2015-06-03",
+     "source": "뉴데일리 경제"
+    },
+    {
+     "title": "[세종파이낸스센터 2차 분양] 차별화된 특급오피스…안전성 높이고 수익률 극대화",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIc0lyOENRVnJ6SzNDb0lCTlhSLTZCV3Boc1AxTU03elI1UVQ3X0pNOUt4OGNyUkd3czNFZVkxNmE1eFhvbk9NMTJGWDhHdVYwT3E2VzVmQ1Y5Y1hEcEdPRlJlZUdubkE?oc=5",
+     "date": "2016-02-28",
+     "source": "금강일보"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -29525,7 +29703,7 @@
      "source": "뉴시스"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -29556,7 +29734,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -29587,7 +29765,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -29773,7 +29951,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -29804,7 +29982,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -29835,7 +30013,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -29866,7 +30044,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -29990,7 +30168,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -30227,7 +30405,7 @@
      "source": "뉴스1"
     }
    ],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -30370,7 +30548,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -30570,7 +30748,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -30601,7 +30779,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -31004,7 +31182,7 @@
    "stage": "공사 중",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-24",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -45886,37 +46064,6 @@
    "exclude": false,
    "articles": [],
    "articles_checked": "2026-10-26",
-   "conv": true
-  },
-  {
-   "id": 1000000000000000832065,
-   "name": "안양 벤처텔",
-   "kind": "용도변경",
-   "sido": "경기",
-   "sigungu": "안양시 동안구",
-   "sgg_code": "41173",
-   "dong": "비산동",
-   "zone": "수도권",
-   "lat": 37.3908094123763,
-   "lng": 126.949557471552,
-   "gfa": 18815,
-   "office_ratio": 0.36,
-   "ratio_n": 2,
-   "floors": "",
-   "bjd": "10100",
-   "plat_gb": "0",
-   "bun": "1107",
-   "ji": "0001",
-   "addr": "경기도 안양시 동안구 비산동 1107-1번지",
-   "public": false,
-   "geocoded": true,
-   "permit": "2025-10-31",
-   "start": null,
-   "complete": null,
-   "stage": "착공 전",
-   "exclude": false,
-   "articles": [],
-   "articles_checked": "2026-10-30",
    "conv": true
   },
   {
@@ -65021,9 +65168,9 @@
    "public": true,
    "geocoded": true,
    "permit": "2025-04-23",
-   "start": null,
+   "start": "2026-11-11",
    "complete": null,
-   "stage": "착공 전",
+   "stage": "공사 중",
    "exclude": false,
    "articles": [
     {
@@ -217622,7 +217769,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -217963,7 +218110,7 @@
    "stage": "공사 중",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -218211,7 +218358,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -218832,7 +218979,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -219727,7 +219874,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -219758,7 +219905,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -219789,7 +219936,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -219820,7 +219967,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -220610,7 +220757,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -221020,7 +221167,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -221101,7 +221248,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -221132,7 +221279,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -221535,7 +221682,7 @@
    "stage": "공사 중",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -221890,7 +222037,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -222338,7 +222485,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -222444,7 +222591,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -223018,7 +223165,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -223142,7 +223289,7 @@
    "stage": "공사 중",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -223521,7 +223668,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -223814,7 +223961,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -223938,7 +224085,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -223969,7 +224116,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -224217,7 +224364,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -224248,7 +224395,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -224279,7 +224426,7 @@
    "stage": "공사 중",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -224658,7 +224805,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -224839,7 +224986,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -225293,7 +225440,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -225324,7 +225471,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -227009,7 +227156,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -227040,7 +227187,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -227338,7 +227485,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -227605,7 +227752,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -227636,7 +227783,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -227903,7 +228050,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -229172,7 +229319,7 @@
    "stage": "착공 전",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -229272,7 +229419,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": false
   },
   {
@@ -229601,7 +229748,7 @@
    "stage": "준공",
    "exclude": false,
    "articles": [],
-   "articles_checked": "2026-10-21",
+   "articles_checked": "2026-12-23",
    "conv": true
   },
   {
@@ -304262,8 +304409,8 @@
    "sgg_code": "48121",
    "dong": "사림동",
    "zone": "지방",
-   "lat": 35.29833,
-   "lng": 128.64486,
+   "lat": 35.2384487263123,
+   "lng": 128.700790574424,
    "gfa": 10556,
    "office_ratio": 0.59,
    "ratio_n": 2,
@@ -304274,7 +304421,7 @@
    "ji": "0014",
    "addr": "경상남도 창원시 의창구 사림동 165-14번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-16",
    "start": "2020-01-23",
    "complete": "2021-05-24",
@@ -304293,8 +304440,8 @@
    "sgg_code": "28275",
    "dong": "가좌동",
    "zone": "수도권",
-   "lat": null,
-   "lng": null,
+   "lat": 37.4927134326104,
+   "lng": 126.67172279177,
    "gfa": 12275,
    "office_ratio": 0.0,
    "ratio_n": 2,
@@ -304305,7 +304452,7 @@
    "ji": "0001",
    "addr": "인천광역시 서해구 가좌동 155-1번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-16",
    "start": "2020-03-04",
    "complete": "2021-08-06",
@@ -304324,8 +304471,8 @@
    "sgg_code": "11380",
    "dong": "응암동",
    "zone": "서울 기타",
-   "lat": 37.61905,
-   "lng": 126.92486,
+   "lat": 37.5983551782719,
+   "lng": 126.920447937152,
    "gfa": 2015,
    "office_ratio": null,
    "ratio_n": 0,
@@ -304336,7 +304483,7 @@
    "ji": "0012",
    "addr": "서울특별시 은평구 응암동 116-12번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-16",
    "start": "2020-10-19",
    "complete": "2021-09-16",
@@ -304386,8 +304533,8 @@
    "sgg_code": "11740",
    "dong": "천호동",
    "zone": "서울 기타",
-   "lat": 37.54036,
-   "lng": 127.14008,
+   "lat": 37.5391111773151,
+   "lng": 127.132405630581,
    "gfa": 1131,
    "office_ratio": null,
    "ratio_n": 0,
@@ -304398,7 +304545,7 @@
    "ji": "0100",
    "addr": "서울특별시 강동구 천호동 167-100번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-15",
    "start": "2020-03-03",
    "complete": "2021-01-28",
@@ -304417,8 +304564,8 @@
    "sgg_code": "11140",
    "dong": "흥인동",
    "zone": "CBD",
-   "lat": 37.55173,
-   "lng": 126.98652,
+   "lat": 37.566366591159,
+   "lng": 127.015555118732,
    "gfa": 2543,
    "office_ratio": null,
    "ratio_n": 0,
@@ -304429,7 +304576,7 @@
    "ji": "0001",
    "addr": "서울특별시 중구 흥인동 117-1번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-15",
    "start": "2020-02-19",
    "complete": "2021-03-03",
@@ -304455,8 +304602,8 @@
    "sgg_code": "41360",
    "dong": "금곡동",
    "zone": "수도권",
-   "lat": 37.6671,
-   "lng": 127.24614,
+   "lat": 37.635765710412,
+   "lng": 127.216463233997,
    "gfa": 26473,
    "office_ratio": 0.84,
    "ratio_n": 2,
@@ -304467,7 +304614,7 @@
    "ji": "0010",
    "addr": "경기도 남양주시 금곡동 185-10번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-15",
    "start": "2020-03-11",
    "complete": null,
@@ -304486,8 +304633,8 @@
    "sgg_code": "26230",
    "dong": "가야동",
    "zone": "지방",
-   "lat": 35.15852,
-   "lng": 129.043,
+   "lat": 35.1537417222036,
+   "lng": 129.034313478575,
    "gfa": 1319,
    "office_ratio": null,
    "ratio_n": 0,
@@ -304498,7 +304645,7 @@
    "ji": "0018",
    "addr": "부산광역시 부산진구 가야동 301-18번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-15",
    "start": "2020-03-16",
    "complete": "2022-05-10",
@@ -304517,8 +304664,8 @@
    "sgg_code": "31110",
    "dong": "성남동",
    "zone": "지방",
-   "lat": 35.58026,
-   "lng": 129.31404,
+   "lat": 35.5542405107078,
+   "lng": 129.320739732213,
    "gfa": 29232,
    "office_ratio": 0.01,
    "ratio_n": 2,
@@ -304529,7 +304676,7 @@
    "ji": "0002",
    "addr": "울산광역시 중구 성남동 251-2번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-14",
    "start": null,
    "complete": "2020-02-26",
@@ -304548,8 +304695,8 @@
    "sgg_code": "11440",
    "dong": "성산동",
    "zone": "YBD",
-   "lat": 37.55508,
-   "lng": 126.91824,
+   "lat": 37.5646356095106,
+   "lng": 126.903552244224,
    "gfa": 8735,
    "office_ratio": 0.0,
    "ratio_n": 2,
@@ -304560,7 +304707,7 @@
    "ji": "0008",
    "addr": "서울특별시 마포구 성산동 592-8번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-14",
    "start": "2020-04-13",
    "complete": "2022-04-19",
@@ -304586,8 +304733,8 @@
    "sgg_code": "11440",
    "dong": "상암동",
    "zone": "YBD",
-   "lat": 37.55273,
-   "lng": 126.91564,
+   "lat": 37.5816825106842,
+   "lng": 126.885960504078,
    "gfa": 46152,
    "office_ratio": 0.93,
    "ratio_n": 2,
@@ -304598,7 +304745,7 @@
    "ji": "0000",
    "addr": "서울특별시 마포구 상암동 1590번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-14",
    "start": null,
    "complete": "2020-01-20",
@@ -304636,8 +304783,8 @@
    "sgg_code": "11140",
    "dong": "태평로1가",
    "zone": "CBD",
-   "lat": 37.55959,
-   "lng": 126.98748,
+   "lat": 37.5676299141375,
+   "lng": 126.976048165043,
    "gfa": 3077,
    "office_ratio": 0.44,
    "ratio_n": 2,
@@ -304648,7 +304795,7 @@
    "ji": "0017",
    "addr": "서울특별시 중구 태평로1가 60-17번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-14",
    "start": null,
    "complete": "2020-01-17",
@@ -304712,8 +304859,8 @@
    "sgg_code": "41133",
    "dong": "하대원동",
    "zone": "수도권",
-   "lat": 37.43955,
-   "lng": 127.165,
+   "lat": 37.4278639440318,
+   "lng": 127.136951608906,
    "gfa": 4996,
    "office_ratio": 0.97,
    "ratio_n": 2,
@@ -304724,7 +304871,7 @@
    "ji": "0000",
    "addr": "경기도 성남시 중원구 하대원동 2번지",
    "public": true,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-14",
    "start": "2020-06-10",
    "complete": "2022-08-19",
@@ -304743,8 +304890,8 @@
    "sgg_code": "41570",
    "dong": "구래동",
    "zone": "수도권",
-   "lat": 37.66623,
-   "lng": 126.64256,
+   "lat": 37.6465045551904,
+   "lng": 126.623733387326,
    "gfa": 2246,
    "office_ratio": null,
    "ratio_n": 0,
@@ -304755,7 +304902,7 @@
    "ji": "0005",
    "addr": "경기도 김포시 구래동 6872-5번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-14",
    "start": "2020-05-26",
    "complete": "2020-12-29",
@@ -304774,8 +304921,8 @@
    "sgg_code": "12130",
    "dong": "학동",
    "zone": "지방",
-   "lat": 34.62948,
-   "lng": 127.64458,
+   "lat": 34.7585299344925,
+   "lng": 127.6561726399,
    "gfa": 4739,
    "office_ratio": 0.29,
    "ratio_n": 2,
@@ -304786,7 +304933,7 @@
    "ji": "0001",
    "addr": "전남광주통합특별시 여수시 학동 191-1번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-14",
    "start": null,
    "complete": "2020-01-22",
@@ -304805,8 +304952,8 @@
    "sgg_code": "11110",
    "dong": "숭인동",
    "zone": "CBD",
-   "lat": 37.60588,
-   "lng": 126.97512,
+   "lat": 37.572807377751,
+   "lng": 127.016075025713,
    "gfa": 20698,
    "office_ratio": 0.05,
    "ratio_n": 2,
@@ -304817,7 +304964,7 @@
    "ji": "0000",
    "addr": "서울특별시 종로구 숭인동 310번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-14",
    "start": null,
    "complete": null,
@@ -304855,8 +305002,8 @@
    "sgg_code": "12210",
    "dong": "지산동",
    "zone": "지방",
-   "lat": null,
-   "lng": null,
+   "lat": 35.1502661124981,
+   "lng": 126.93289152231,
    "gfa": 3216,
    "office_ratio": 0.69,
    "ratio_n": 2,
@@ -304867,7 +305014,7 @@
    "ji": "0027",
    "addr": "전남광주통합특별시 동구 지산동 715-27번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-14",
    "start": null,
    "complete": null,
@@ -304886,8 +305033,8 @@
    "sgg_code": "11560",
    "dong": "양평동4가",
    "zone": "YBD",
-   "lat": 37.52206,
-   "lng": 126.90554,
+   "lat": 37.5386852750847,
+   "lng": 126.89512741486,
    "gfa": 1113,
    "office_ratio": null,
    "ratio_n": 0,
@@ -304898,7 +305045,7 @@
    "ji": "0000",
    "addr": "서울특별시 영등포구 양평동4가 207번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-14",
    "start": null,
    "complete": null,
@@ -304917,8 +305064,8 @@
    "sgg_code": "11530",
    "dong": "개봉동",
    "zone": "서울 기타",
-   "lat": 37.49466,
-   "lng": 126.85542,
+   "lat": 37.490824103885,
+   "lng": 126.856583532171,
    "gfa": 2051,
    "office_ratio": null,
    "ratio_n": 0,
@@ -304929,7 +305076,7 @@
    "ji": "0006",
    "addr": "서울특별시 구로구 개봉동 261-6번지",
    "public": true,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-14",
    "start": null,
    "complete": null,
@@ -304948,8 +305095,8 @@
    "sgg_code": "41115",
    "dong": "우만동",
    "zone": "수도권",
-   "lat": 37.27219,
-   "lng": 127.02018,
+   "lat": 37.2878111601009,
+   "lng": 127.029332375468,
    "gfa": 1276,
    "office_ratio": null,
    "ratio_n": 0,
@@ -304960,7 +305107,7 @@
    "ji": "0010",
    "addr": "경기도 수원시 팔달구 우만동 485-10번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-14",
    "start": null,
    "complete": null,
@@ -304979,8 +305126,8 @@
    "sgg_code": "31110",
    "dong": "성남동",
    "zone": "지방",
-   "lat": 35.57482,
-   "lng": 129.31408,
+   "lat": 35.5542405107078,
+   "lng": 129.320739732213,
    "gfa": 29232,
    "office_ratio": 0.01,
    "ratio_n": 2,
@@ -304991,7 +305138,7 @@
    "ji": "0002",
    "addr": "울산광역시 중구 성남동 251-2번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-13",
    "start": "2020-01-29",
    "complete": "2020-04-24",
@@ -305010,8 +305157,8 @@
    "sgg_code": "11680",
    "dong": "삼성동",
    "zone": "GBD",
-   "lat": 37.50176,
-   "lng": 127.07558,
+   "lat": 37.5062172715413,
+   "lng": 127.052393788144,
    "gfa": 6447,
    "office_ratio": 0.66,
    "ratio_n": 2,
@@ -305022,7 +305169,7 @@
    "ji": "0026",
    "addr": "서울특별시 강남구 삼성동 142-26번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-13",
    "start": "2020-01-17",
    "complete": "2020-05-01",
@@ -305041,8 +305188,8 @@
    "sgg_code": "41390",
    "dong": "월곶동",
    "zone": "수도권",
-   "lat": 37.39159,
-   "lng": 126.79524,
+   "lat": 37.3906252457794,
+   "lng": 126.742176722025,
    "gfa": 3811,
    "office_ratio": 0.0,
    "ratio_n": 2,
@@ -305053,7 +305200,7 @@
    "ji": "0010",
    "addr": "경기도 시흥시 월곶동 999-10번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-13",
    "start": "2021-11-02",
    "complete": null,
@@ -305079,8 +305226,8 @@
    "sgg_code": "11650",
    "dong": "방배동",
    "zone": "GBD",
-   "lat": 37.46907,
-   "lng": 127.04612,
+   "lat": 37.4933475579085,
+   "lng": 126.990665053679,
    "gfa": 9293,
    "office_ratio": 0.3,
    "ratio_n": 2,
@@ -305091,7 +305238,7 @@
    "ji": "0027",
    "addr": "서울특별시 서초구 방배동 796-27번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-10",
    "start": null,
    "complete": "2020-05-15",
@@ -305129,8 +305276,8 @@
    "sgg_code": "11500",
    "dong": "화곡동",
    "zone": "서울 기타",
-   "lat": 37.55219,
-   "lng": 126.82428,
+   "lat": 37.5470245457794,
+   "lng": 126.846518709337,
    "gfa": 1770,
    "office_ratio": null,
    "ratio_n": 0,
@@ -305141,7 +305288,7 @@
    "ji": "0068",
    "addr": "서울특별시 강서구 화곡동 24-68번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-10",
    "start": "2020-03-25",
    "complete": "2021-08-31",
@@ -305160,8 +305307,8 @@
    "sgg_code": "41273",
    "dong": "원곡동",
    "zone": "수도권",
-   "lat": 37.27829,
-   "lng": 126.65822,
+   "lat": 37.3329863800562,
+   "lng": 126.792978870869,
    "gfa": 589,
    "office_ratio": null,
    "ratio_n": 0,
@@ -305172,7 +305319,7 @@
    "ji": "0008",
    "addr": "경기도 안산시 단원구 원곡동 741-8번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-10",
    "start": "2020-01-16",
    "complete": "2020-08-05",
@@ -305191,8 +305338,8 @@
    "sgg_code": "51170",
    "dong": "천곡동",
    "zone": "지방",
-   "lat": 37.50558,
-   "lng": 129.05834,
+   "lat": 37.5252401577628,
+   "lng": 129.117448602536,
    "gfa": 2797,
    "office_ratio": null,
    "ratio_n": 0,
@@ -305203,7 +305350,7 @@
    "ji": "0000",
    "addr": "강원특별자치도 동해시 천곡동 817번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-10",
    "start": null,
    "complete": "2020-06-26",
@@ -305222,8 +305369,8 @@
    "sgg_code": "12330",
    "dong": "수완동",
    "zone": "지방",
-   "lat": null,
-   "lng": null,
+   "lat": 35.1970408492683,
+   "lng": 126.825824073353,
    "gfa": 2636,
    "office_ratio": null,
    "ratio_n": 0,
@@ -305234,7 +305381,7 @@
    "ji": "0000",
    "addr": "전남광주통합특별시 광산구 수완동 936번지",
    "public": true,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-10",
    "start": "2020-02-17",
    "complete": "2020-03-23",
@@ -305253,8 +305400,8 @@
    "sgg_code": "28185",
    "dong": "동춘동",
    "zone": "수도권",
-   "lat": 37.40861,
-   "lng": 126.65092,
+   "lat": 37.4095856095511,
+   "lng": 126.670802046825,
    "gfa": 2176,
    "office_ratio": null,
    "ratio_n": 0,
@@ -305265,7 +305412,7 @@
    "ji": "0002",
    "addr": "인천광역시 연수구 동춘동 921-2번지",
    "public": true,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-10",
    "start": "2020-06-18",
    "complete": null,
@@ -305284,8 +305431,8 @@
    "sgg_code": "11290",
    "dong": "종암동",
    "zone": "서울 기타",
-   "lat": 37.60771,
-   "lng": 127.0229,
+   "lat": 37.6029251946489,
+   "lng": 127.032094947426,
    "gfa": 2382,
    "office_ratio": null,
    "ratio_n": 0,
@@ -305296,7 +305443,7 @@
    "ji": "0543",
    "addr": "서울특별시 성북구 종암동 3-543번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-10",
    "start": null,
    "complete": null,
@@ -305315,8 +305462,8 @@
    "sgg_code": "41465",
    "dong": "풍덕천동",
    "zone": "수도권",
-   "lat": 37.33395,
-   "lng": 127.07272,
+   "lat": 37.3213104295554,
+   "lng": 127.09666405568,
    "gfa": 4220,
    "office_ratio": 1.0,
    "ratio_n": 2,
@@ -305327,7 +305474,7 @@
    "ji": "0000",
    "addr": "경기도 용인시 수지구 풍덕천동 1084번지",
    "public": true,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-10",
    "start": "2020-04-13",
    "complete": "2020-10-23",
@@ -305377,8 +305524,8 @@
    "sgg_code": "27230",
    "dong": "매천동",
    "zone": "지방",
-   "lat": 35.93287,
-   "lng": 128.58122,
+   "lat": 35.9077082809028,
+   "lng": 128.539691666395,
    "gfa": 1622,
    "office_ratio": null,
    "ratio_n": 0,
@@ -305389,7 +305536,7 @@
    "ji": "0000",
    "addr": "대구광역시 북구 매천동 428번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-09",
    "start": "2020-01-31",
    "complete": "2020-08-07",
@@ -305408,8 +305555,8 @@
    "sgg_code": "36110",
    "dong": "어진동",
    "zone": "지방",
-   "lat": 36.56118,
-   "lng": 127.27064,
+   "lat": 36.4956247420136,
+   "lng": 127.264978656685,
    "gfa": 52650,
    "office_ratio": 0.6,
    "ratio_n": 2,
@@ -305420,7 +305567,7 @@
    "ji": "0000",
    "addr": "세종특별자치시  어진동 657번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-09",
    "start": "2020-01-16",
    "complete": "2020-02-17",
@@ -305439,8 +305586,8 @@
    "sgg_code": "11680",
    "dong": "논현동",
    "zone": "GBD",
-   "lat": 37.50044,
-   "lng": 127.07574,
+   "lat": 37.5205445354163,
+   "lng": 127.032142997851,
    "gfa": 6902,
    "office_ratio": 0.69,
    "ratio_n": 2,
@@ -305451,7 +305598,7 @@
    "ji": "0000",
    "addr": "서울특별시 강남구 논현동 62번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-09",
    "start": "2020-01-17",
    "complete": "2020-07-31",
@@ -305470,8 +305617,8 @@
    "sgg_code": "11560",
    "dong": "영등포동3가",
    "zone": "YBD",
-   "lat": 37.51563,
-   "lng": 126.90934,
+   "lat": 37.5192333397074,
+   "lng": 126.906338680386,
    "gfa": 2174,
    "office_ratio": null,
    "ratio_n": 0,
@@ -305482,7 +305629,7 @@
    "ji": "0008",
    "addr": "서울특별시 영등포구 영등포동3가 5-8번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-09",
    "start": "2020-05-12",
    "complete": "2021-05-14",
@@ -305501,8 +305648,8 @@
    "sgg_code": "11560",
    "dong": "영등포동4가",
    "zone": "YBD",
-   "lat": 37.51093,
-   "lng": 126.91246,
+   "lat": 37.518978837242,
+   "lng": 126.902808239593,
    "gfa": 1366,
    "office_ratio": null,
    "ratio_n": 0,
@@ -305513,7 +305660,7 @@
    "ji": "0001",
    "addr": "서울특별시 영등포구 영등포동4가 117-1번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-09",
    "start": "2020-04-21",
    "complete": "2020-12-24",
@@ -305532,8 +305679,8 @@
    "sgg_code": "11440",
    "dong": "서교동",
    "zone": "YBD",
-   "lat": 37.56454,
-   "lng": 126.91656,
+   "lat": 37.5536688543536,
+   "lng": 126.921147550326,
    "gfa": 2426,
    "office_ratio": null,
    "ratio_n": 0,
@@ -305544,7 +305691,7 @@
    "ji": "0028",
    "addr": "서울특별시 마포구 서교동 355-28번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-09",
    "start": null,
    "complete": null,
@@ -305563,8 +305710,8 @@
    "sgg_code": "11215",
    "dong": "능동",
    "zone": "서울 기타",
-   "lat": 37.5432,
-   "lng": 127.09536,
+   "lat": 37.5558588334086,
+   "lng": 127.079100231487,
    "gfa": 2610,
    "office_ratio": null,
    "ratio_n": 0,
@@ -305575,7 +305722,7 @@
    "ji": "0004",
    "addr": "서울특별시 광진구 능동 279-4번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-09",
    "start": null,
    "complete": null,
@@ -305594,8 +305741,8 @@
    "sgg_code": "41133",
    "dong": "성남동",
    "zone": "수도권",
-   "lat": 37.44304,
-   "lng": 127.17252,
+   "lat": 37.4346736195084,
+   "lng": 127.137359597559,
    "gfa": 4998,
    "office_ratio": 0.0,
    "ratio_n": 2,
@@ -305606,7 +305753,7 @@
    "ji": "0000",
    "addr": "경기도 성남시 중원구 성남동 2261번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-09",
    "start": "2020-05-08",
    "complete": "2021-09-07",
@@ -305625,8 +305772,8 @@
    "sgg_code": "47230",
    "dong": "완산동",
    "zone": "지방",
-   "lat": 36.00088,
-   "lng": 128.9355,
+   "lat": 35.9599692524864,
+   "lng": 128.933565191688,
    "gfa": 988,
    "office_ratio": null,
    "ratio_n": 0,
@@ -305637,7 +305784,7 @@
    "ji": "0000",
    "addr": "경상북도 영천시 완산동 1102번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-09",
    "start": "2020-01-10",
    "complete": "2020-03-18",
@@ -305687,8 +305834,8 @@
    "sgg_code": "31200",
    "dong": "신천동",
    "zone": "지방",
-   "lat": 35.59871,
-   "lng": 129.398,
+   "lat": 35.6382417052919,
+   "lng": 129.348240711822,
    "gfa": 1123,
    "office_ratio": null,
    "ratio_n": 0,
@@ -305699,7 +305846,7 @@
    "ji": "0002",
    "addr": "울산광역시 북구 신천동 203-2번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-08",
    "start": "2020-03-13",
    "complete": "2020-06-24",
@@ -305725,8 +305872,8 @@
    "sgg_code": "27170",
    "dong": "평리동",
    "zone": "지방",
-   "lat": 35.8791,
-   "lng": 128.55358,
+   "lat": 35.8718753770208,
+   "lng": 128.559120010569,
    "gfa": 17012,
    "office_ratio": 0.83,
    "ratio_n": 2,
@@ -305737,7 +305884,7 @@
    "ji": "0009",
    "addr": "대구광역시 서구 평리동 1230-9번지",
    "public": true,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-08",
    "start": null,
    "complete": null,
@@ -305756,8 +305903,8 @@
    "sgg_code": "11140",
    "dong": "신당동",
    "zone": "CBD",
-   "lat": 37.55877,
-   "lng": 127.00008,
+   "lat": 37.5660291193612,
+   "lng": 127.012976368446,
    "gfa": 3370,
    "office_ratio": 0.07,
    "ratio_n": 2,
@@ -305768,7 +305915,7 @@
    "ji": "0110",
    "addr": "서울특별시 중구 신당동 251-110번지",
    "public": false,
-   "geocoded": false,
+   "geocoded": true,
    "permit": "2020-01-08",
    "start": "2020-10-06",
    "complete": "2022-08-31",
@@ -306543,37 +306690,6 @@
    "start": "2021-04-15",
    "complete": "2022-05-16",
    "stage": "준공",
-   "exclude": false,
-   "articles": [],
-   "articles_checked": "2026-12-04",
-   "conv": false
-  },
-  {
-   "id": 1084100058606,
-   "name": "서둔동 역세권1지구 6-3,4블럭 업무시설 (김인수)",
-   "kind": "신축",
-   "sido": "경기",
-   "sigungu": "수원시 권선구",
-   "sgg_code": "41113",
-   "dong": "서둔동",
-   "zone": "수도권",
-   "lat": 37.26804,
-   "lng": 126.98364,
-   "gfa": 20800,
-   "office_ratio": null,
-   "ratio_n": 0,
-   "floors": "",
-   "bjd": "13100",
-   "plat_gb": "2",
-   "bun": "0000",
-   "ji": "0000",
-   "addr": "경기도 수원시 권선구 서둔동 블록",
-   "public": false,
-   "geocoded": false,
-   "permit": "2019-12-30",
-   "start": "2020-06-04",
-   "complete": null,
-   "stage": "공사 중",
    "exclude": false,
    "articles": [],
    "articles_checked": "2026-12-04",
@@ -410789,7 +410905,7 @@
   {
    "year": 2019,
    "amount": 11.5,
-   "count": 3774,
+   "count": 3788,
    "months": 12
   },
   {
@@ -410831,7 +410947,7 @@
   {
    "year": 2026,
    "amount": 12.9,
-   "count": 3364,
+   "count": 3368,
    "months": 12
   }
  ],
@@ -467840,8 +467956,8 @@
  "deal_ppy": [
   {
    "quarter": "2019Q1",
-   "전국": 1032,
-   "전국_n": 818,
+   "전국": 1023,
+   "전국_n": 832,
    "서울": 1657,
    "서울_n": 260,
    "CBD": 1866,
@@ -468429,18 +468545,18 @@
   },
   {
    "quarter": "2026Q4",
-   "전국": 1643,
-   "전국_n": 481,
-   "경기": 1010,
-   "경기_n": 101,
+   "전국": 1642,
+   "전국_n": 485,
+   "경기": 1032,
+   "경기_n": 102,
    "BBD": 2287,
    "BBD_n": 16,
-   "서울": 2937,
-   "서울_n": 270,
-   "서울 기타": 1677,
-   "서울 기타_n": 73,
-   "GBD": 3364,
-   "GBD_n": 106,
+   "서울": 2918,
+   "서울_n": 272,
+   "서울 기타": 1653,
+   "서울 기타_n": 74,
+   "GBD": 3324,
+   "GBD_n": 107,
    "YBD": 2140,
    "YBD_n": 55,
    "CBD": 5376,
@@ -468931,22 +469047,22 @@
  ],
  "news": [
   {
-   "title": "\"1.3조 서울스퀘어 인수 참여했는데\"…삼성증권, 당혹해하는 이유",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Da3k2eFhnX2NzRWVvQ3diemQ2TDQwN1BrN05JOGc4dWxjZ2NhWXhIcXc3WU02WXhHQmJnNkVpai1MMHE4ZHJDWGFsY0dkNTg4S1R3NnV1OTJOcVJ0b3RxTzB3?oc=5",
-   "date": "2026-12-22",
-   "source": "디지털데일리"
-  },
-  {
    "title": "직원 출근시키려 기업들 돈 쓰더니…뜻밖의 호황 누리는 곳",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FSlhsTW1ZNldzUUxPVjdFZDdsUzAtRGZvUFFUSG5qblFMcEVjOVg1RF9vSTFHSldaU1dMZXdTTXl6N1E0dHFZVUxWU0RFMjd3b2t3MHhMUFo4Zw?oc=5",
    "date": "2026-12-16",
    "source": "한국경제"
   },
   {
-   "title": "성수 핵심 상가 월세 3억 시대…비핵심 상권은 임차인 '썰렁'",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FS2lsNnUtZEJiTGRiZ2JvdjB0UUhuQ1JNTXVsekZlZVQyMFhUR19qYnpPbWVYZmxEY2R5emVHU2hYS0c2MGd1ckpnTnpjMl83M2JlRzVQcHFiS3gz?oc=5",
-   "date": "2026-12-16",
-   "source": "뉴스핌"
+   "title": "부동산플래닛 “10월 서울 오피스 매매시장 반등, 오피스빌딩·사무실 거래금액 전월比 10배 이상 증가”",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KdTNKYzQzVzEwSng2eDJRM3NzLUtQZ2s5YXRYR2dta1VCVWI2eDB4RTVqcDJHVmxQTk5ablVMOWJDSmh4YWhpa29MeXhOQTlCQkdINGs4bllMS3pGdlHSAWNBVV95cUxQSnRTN1hBem9kOE5QNFQtamZVam9RYnhJNWI4ampSVHF0MXkwaktnSE9QS2ZRWVVDVUlKT2ctV2hhUktiZmZwOVd1Vk5GTWUtM3lFOUE3RUhNSE5aTl9ack1ndmc?oc=5",
+   "date": "2026-12-11",
+   "source": "스포츠경향"
+  },
+  {
+   "title": "서울 오피스 매매시장 \"대형 자산이 이끈 선별적 반등\" 거래액 전월比 10배 급증",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vMHloSUMtSUlnRW8yRWZEZXpnZEdtMlpGdW5UWkZfQ2pDTlRYYlNsdzdudExLV3N6Ry1MUEhHX1Q5REFGU0UwbHo5cG1PMnktdVo0QmRxOWlzZzBHOVgxdXczU1JHeTlTeVN1T0VzUG1iZw?oc=5",
+   "date": "2026-12-10",
+   "source": "프라임경제"
   },
   {
    "title": "주택은 세금에 얼어붙고, 오피스는 공실률 떨어지고…부동산 '돈맥' 어디로?",
@@ -468956,15 +469072,9 @@
   },
   {
    "title": "“큰손들 뭉칫돈 몰렸다”…서울 오피스 한 달 새 2.3조 거래",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA4c1I2Z1FQNTZBb0lFaWx5YW5ZX0JoaGhyZnZCOU93NkJsUk1walprSFZvaVMzOHJPRGpWdEU1amdHSjh5MVE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lV3NPLUJWLWtmYjVGVnVDbnQ1Y05HX2hyeUx6MmJWQnN3b0tKeEw3MGx3dXB5bnExTTRkSVB0VElUQmktcVZMV09QSVlEeTlhVThfZnk2cGNuT1gxWko2eDBBUUtvYXdzRTdBM3VPQUNWUQ?oc=5",
    "date": "2026-12-07",
    "source": "매일경제"
-  },
-  {
-   "title": "신영에셋 '선별 시장' 진단…내년 상업용부동산 거래 제자리",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PMzNGWE1RcVBNVWdYWVZRUE5XdjB1d0I5Yl9GZEpxd2NfTXF4LWZfX1d3YXZGT2NuZ1JPXzZwQ0diWEp5OUd1ZWl3dDdiTHFOLTNCZ0V3Z2dOYlNvUlNDQWI1cm5XTGs?oc=5",
-   "date": "2026-12-04",
-   "source": "자본시장뉴스"
   },
   {
    "title": "서울 한복판 5만평 빌딩 들어선다…\"오피스 공급 폭탄 현실로\"",
@@ -468973,22 +469083,16 @@
    "source": "이데일리"
   },
   {
-   "title": "부산 상업용 부동산 임대시장 부진…상가·오피스 임대료 하락",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VWWZDdlNkOGtQeDRzV1F1cnJOanQzU2ZRNkRFQWlVX0didEhBdDY1Yi1LY25uQmhBSE9YS2c4RFgwcDdyU2NSMy1iZDkwNnNnVndzZTJXYWJxYjTSAWBBVV95cUxPVFJNYW9ZdGtBcjZST1lrYkN4TmtLN2RQLUNNQ0pEZURQeDVMZWFJYUxIREtycmNUTThfSUwyN2FVMHVZdnNXUDIyb3p4bnppcllkWUNZNlY3WG5OUnBFdmY?oc=5",
-   "date": "2026-11-25",
-   "source": "연합뉴스"
-  },
-  {
    "title": "글로벌 오피스 개발 가뭄 속 서울은 예외…신규 개발 사업성 2035년까지 유지",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcVdDLWc1TGZJSjhRTUppQ04tREpCTFF6QVNBT0VfazBYamlIdlcxU2VQb0NXcnpHVEpGS01xM2QtR2ljTWRCRk9rdXVGLThzMTM5RjA1WDZ2VmotNDl1bWY1N0d2UVUtVF9yM202RzJoa29pZWFiNG5HeHVscFI1ZUZNVHE5VUlNSGsxemNPQ0FTbno4TDBJall1SzZZZw?oc=5",
    "date": "2026-11-17",
    "source": "Cushman & Wakefield"
   },
   {
-   "title": "서울 오피스 공실률 5.7%로 하락…거래액 7조4000억원",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kcW9mellBS3BCZ1NGcURkd3Rra1kxUi1jWjRyZ2FYeGdVVUhLSk9NbUp2ZXktZU1MSWNlNWZieng4Rl9XTXZKR2I3R29la3h6a2h0Y1d6MnhlWFg5WVZNYUdQNzNGN1B5T01jVW5HV3U?oc=5",
-   "date": "2026-11-14",
-   "source": "신아일보"
+   "title": "여의도 공실률 2.3% vs 기타 권역 10%...서울 오피스 시장 양극화",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MSUhCS0FiYVZqRkZUOXNydnRuNndlazhaUy1pYnlCMmRrZjZtdUg5ZVVSWktqelI5X2xHWFpvLWZiRGc5dVBub3JmTEhmV0NNaUFFZEJVbW9pM29ZcVVxbFAxR2lsVFRpSWpqOVZpekZ4R2ZjVEdNQ0tuYVk?oc=5",
+   "date": "2026-11-13",
+   "source": "비욘드포스트"
   },
   {
    "title": "전남광주 상가·오피스 임대료 동반 하락…금리 인상에 내년도 ‘먹구름’",
@@ -468997,16 +469101,10 @@
    "source": "전남일보|진일보"
   },
   {
-   "title": "울진해경, 함정승조원지원시설 신축 공사 착공...137억 원 투입",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DZlhrT2hyVUNSLVRRVmEwdkVFQ2duMGdIdU5qNUhUc0o2ZVBpTGQtMU84eDNYekVpdGt2R1RVaUw5RktqdGlKcFdaMm1MZ3ZpOVozQWU5ZHU?oc=5",
-   "date": "2026-11-10",
-   "source": "경북신문"
-  },
-  {
-   "title": "울진해경, 함정승조원지원시설 신축 공사 착공",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94ZmdQc3VkYXBwUGNUajZFMHBiX2NiYm40QUVKRE5mcE5DTlZzdE1oNXNOT1JfSnFGbVNxRGlPTmJBOUJRMnRpQVpHdVlqMENUX0UwVm5LREg2ZmlMUHFSOGp5Z1gtY2h3NW1PZQ?oc=5",
-   "date": "2026-11-10",
-   "source": "울진투데이"
+   "title": "강원도 오피스 공실률 20%…전국 평균 상회",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQenVFVHNlYVVSZWhvTldxeVNrWmxfaUNxM2hlaE5kT2FrQUM0bWpkNjBtTHk3M2xpMW13dWZuTlZxMW5LemVyQ0lkU3VuX2RqZ0VhTDJVZUhvd1U?oc=5",
+   "date": "2026-11-02",
+   "source": "KBS 뉴스"
   },
   {
    "title": "“지방은 줄줄이 하락하는데”…서울 오피스 임대료 19분기째 올랐다",
@@ -469015,10 +469113,10 @@
    "source": "매일경제"
   },
   {
-   "title": "분당구보건소 신축공사 착공…2028년 탈바꿈",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oWl83N19vc0EzWnNOdy1uanloMEtuTWU1LWdoTlNtZXhXRE5wRnRxakVsUk0xZkhhOFFfYnY1TlRpRnFJZkRrNHVwa3pNQV9pdElON1hiQ3lJcXM?oc=5",
+   "title": "전남광주 일반상가 공실률 15%…오피스 17%",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKMU1fR3BmNW53XzhFQmpGZnhtWkNyQ3pXZk5YeWxwVXlRXzh4dXh3dmJkYzRfTG5RWmxzc1UxdEc4U2l3TURNeXZOOUxxekh6NDBXVUlYZzI3dXPSAWBBVV95cUxPaVlFaXlFcXl0YXpLd0RZbWM3aFpnQTUwT2w4VEJsSkVyaUhXeV9CMkxIUTR4X0ZyS0FDbXo3bUhFTzlLVC1XODZGcjVmcWRvYkx5MjZvWng0aXNVdk9uNlE?oc=5",
    "date": "2026-10-29",
-   "source": "경기일보"
+   "source": "연합뉴스"
   },
   {
    "title": "서울 오피스 임대료 19개 분기 연속 상승…지방은 모두 하락",
@@ -469039,10 +469137,10 @@
    "source": "글로벌이코노믹"
   },
   {
-   "title": "3600억원 규모 태백교도소 내년 착공…500명 일자리 지역 연계 추진",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FcVRZQjhDS1VSM3FWeVc4QUFEV09PVG80UDBlOFZ2QW9KLVYzcUpqNnBDRFpkWTZFNlMtbWI5c0xBdU90WG9LV1dsSDNtUjByZTJKVUZOQU0waFVoem1JZXhHUXZnSkE?oc=5",
-   "date": "2026-09-25",
-   "source": "강원도민일보"
+   "title": "서울 오피스 분기별 시장 보고서 | 2026 Q3",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1bFNMSHBpM25IeU1GcEhvanNObm9lSjYyNU9rd2c3ak42dEs5dTN2MHF1QTdXV3c2YjZpbWJ1MGRpTy1od2NWSmdaSHFSbllhVzBLWUl3YnlKeW9zQkp2UWFEUi1lVUNPOVZSMkZkME9jWXJxTVE?oc=5",
+   "date": "2026-10-14",
+   "source": "Colliers"
   },
   {
    "title": "서울 오피스 공실률 6.5%로 상승…공급 늘어도 프라임 임대료는 올랐다",
@@ -469051,16 +469149,10 @@
    "source": "산업일보"
   },
   {
-   "title": "JLL 코리아, 2026년 2분기 서울 오피스 시장 동향 발표",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EaE1NWjdqM3k2WlhVV0lGLXZkR0xkeE94UmpXcHJHMjBvQURSVHdBOFRzZkVXa3kyV0kyQndjeWVib0hBa2ZPTWE2bTI5Z1NwbVVhUjkwMXdhdGFrNzEyUnlMM3BmQnBoZWhVRkt3QWhWRlJuQjJzUk9CRGw4dw?oc=5",
-   "date": "2026-07-28",
-   "source": "JLL"
-  },
-  {
-   "title": "서울 대형 오피스 공급과잉 '경고등'",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0za0ltcUlBbExycHFPOTZfTzUzZEVyeENMSHJ0dUVZNzhnYTRDVExUQ19wYW8zdTJVNzRWMEN5WGNiZzB1OVJaR3dFMUZXelhZSlh6TGpheDk?oc=5",
-   "date": "2026-07-27",
-   "source": "매일경제"
+   "title": "전국 오피스 임대료 0.42%↑…소규모 상가 분기 수익률 0.86%",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KNWJFcUhpdjRlRzVmQjF0QU9tZV9HekxSN3RPTER4NEtQdE5Fb2JYeWJacWpQWUJPYkdwZkctRkNtc0h4ek90bFpPM1pwYTZFWTRMVUFIejdJTmRQ?oc=5",
+   "date": "2026-07-30",
+   "source": "뉴스핌"
   },
   {
    "title": "오피스 임대료도 강남이 앞섰다…상반기 거래 70%가 오피스",
@@ -469069,16 +469161,22 @@
    "source": "연합인포맥스"
   },
   {
-   "title": "서울 오피스 분기별 시장 보고서 | 2026 Q2",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1EUVdzckZvWUt1QzU5SWlKaVd3bC01YWYzemNhM24zZlRJNDJDZkdDcVZnS0QzQ2lfVFpqMS1pUURMYllmeDNPQ0Nfbk44SGM4dzVTUzBIM3VjVlZxNFdWMEFOT3ZaM3c0ZXJyRWtOZGNpSjViYnlSMVVxdw?oc=5",
-   "date": "2026-07-13",
-   "source": "Colliers"
-  },
-  {
    "title": "[2026 상반기 리그테이블][부동산] 저조한 거래 속 CBD 오피스가 시장 지탱",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mc3JMMG1CV0g4RjNLTFREaUwzS0hLd3ptLUw0OS05R3czaGRqXzRualdXbVNkVVJWQ0wwdWpySlgtTV9NcWF1MFJ0Z19pNlR3d1JkWFBsN0tvZw?oc=5",
    "date": "2026-07-08",
    "source": "블로그"
+  },
+  {
+   "title": "[2026 상반기 리그테이블] [부동산] 저조한 거래 속 CBD 오피스가 시장 지탱",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5xRUE0UTM1NVgtOVlDa3BKczUzQzduQVkxZkdiTHp6bHNGTFU1eXJYQjlrZXdXZy1PT2lKelhISTh2am9pVFBBS1ZFVkFIUU0?oc=5",
+   "date": "2026-07-02",
+   "source": "딜사이트"
+  },
+  {
+   "title": "상업용 부동산 거래 역대 최대 34조... 프라임 오피스 중심 시장 견인",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KUHJJei1lQTI5QTdLdl95cmxsV2pTNk8wcHhOMWhSb2pMazNoRnRvNXdPZllYNy1JUG5YaWQzeE9aMWVfekhWQmV3R3FhWE5mZEkweUlZYkhaWDRmYkl2T0JlNjQyWEZz0gFsQVVfeXFMTWkxNU53WldqOFF0azdLVzAzeVJ6RVdHTEVmMnV2RkxCa0RFM2ZlMU0yNndIdm5ud1NWWmotRWlVenBsbFhVVDlCdHpzRHJvcGJRenJPbmhlOWRKalV3WHN4eC16Zks2bDZoUTBG?oc=5",
+   "date": "2026-04-16",
+   "source": "리얼캐스트"
   }
  ]
 }
